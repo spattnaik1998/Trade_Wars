@@ -1,0 +1,53 @@
+event,window,group,hs6_lines,lost_kt,lost_share_of_exports_pct,redirect_raw,redirect_supply_adj,redirect_demand_adj,supply_change_pct,redirect_main,reliable
+CHN→AUS 2020,3-yr pre,Coal,3,80647.45,19.599,0.701,,0.717,,0.717,True
+CHN→AUS 2020,3-yr pre,Logs,4,4276.23,94.784,0.131,,0.128,,0.128,True
+CHN→AUS 2020,3-yr pre,Barley,1,4245.548,68.684,1.419,0.881,1.375,40.251,0.881,True
+CHN→AUS 2020,3-yr pre,Copper ores,1,1044.595,52.414,0.511,,0.772,,0.772,True
+CHN→AUS 2020,3-yr pre,Cotton,1,248.446,36.07,1.737,2.353,2.16,-14.369,2.353,True
+CHN→AUS 2020,3-yr pre,Wine,3,145.31,17.564,-0.136,-0.494,0.009,8.634,-0.494,True
+CHN→AUS 2020,3-yr pre,Sugar,1,142.808,4.21,-1.528,0.683,-4.774,-9.437,0.683,False
+CHN→AUS 2020,3-yr pre,Beef,3,35.681,4.026,-3.873,-4.844,-9.301,-16.663,-4.844,False
+CHN→AUS 2020,3-yr pre,Sawn timber,2,22.904,15.778,-1.865,,-1.993,,-1.993,True
+CHN→AUS 2020,3-yr pre,Crustaceans/lobster,2,6.522,47.868,0.094,,-0.645,,-0.645,True
+CHN→AUS 2020,main,Coal,3,81678.62,19.669,0.658,,0.736,,0.736,True
+CHN→AUS 2020,main,Logs,4,4056.541,93.693,0.129,,0.129,,0.129,True
+CHN→AUS 2020,main,Barley,1,3194.036,67.933,2.02,1.114,1.98,57.107,1.114,True
+CHN→AUS 2020,main,Copper ores,1,1106.762,54.531,0.505,,0.779,,0.779,True
+CHN→AUS 2020,main,Cotton,1,291.112,45.366,1.791,2.502,2.05,-18.423,2.502,True
+CHN→AUS 2020,main,Wine,3,147.2,17.714,-0.146,-0.635,0.213,12.369,-0.635,True
+CHN→AUS 2020,main,Sugar,1,125.218,3.883,-0.546,1.408,-7.082,-7.472,1.408,False
+CHN→AUS 2020,main,Beef,3,73.975,7.918,-2.0,-0.169,-4.14,-20.198,-0.169,False
+CHN→AUS 2020,main,Sawn timber,2,17.058,13.67,-1.652,,-1.665,,-1.665,True
+CHN→AUS 2020,main,Crustaceans/lobster,2,8.634,63.954,0.33,,0.097,,0.097,True
+CHN→AUS 2020,post 2021 only,Coal,3,80328.914,19.344,0.994,,0.86,,0.86,True
+CHN→AUS 2020,post 2021 only,Logs,4,4038.312,93.272,0.177,,0.195,,0.195,True
+CHN→AUS 2020,post 2021 only,Barley,1,3194.036,67.933,2.127,1.158,1.973,59.43,1.158,True
+CHN→AUS 2020,post 2021 only,Copper ores,1,1101.06,54.25,0.453,,0.728,,0.728,True
+CHN→AUS 2020,post 2021 only,Cotton,1,286.507,44.649,1.061,4.511,1.193,-55.929,4.511,True
+CHN→AUS 2020,post 2021 only,Wine,3,144.608,17.402,-0.139,-0.872,-0.005,19.42,-0.872,True
+CHN→AUS 2020,post 2021 only,Sugar,1,125.218,3.883,1.191,3.025,-3.433,-6.605,3.025,False
+CHN→AUS 2020,post 2021 only,Beef,3,81.037,8.674,-1.759,-0.002,-2.916,-20.101,-0.002,False
+CHN→AUS 2020,post 2021 only,Sawn timber,2,16.377,13.124,-1.348,,-2.003,,-2.003,True
+CHN→AUS 2020,post 2021 only,Crustaceans/lobster,2,8.672,64.233,0.335,,0.157,,0.157,True
+CHN→AUS 2020,pre 2019 only,Coal,3,81201.59,19.467,0.634,,0.507,,0.507,True
+CHN→AUS 2020,pre 2019 only,Logs,4,4250.41,95.907,0.144,,0.147,,0.147,True
+CHN→AUS 2020,pre 2019 only,Barley,1,1926.59,56.485,3.361,1.86,3.286,57.099,1.86,True
+CHN→AUS 2020,pre 2019 only,Copper ores,1,1037.583,51.716,0.495,,0.781,,0.781,True
+CHN→AUS 2020,pre 2019 only,Cotton,1,360.306,64.851,1.878,2.086,1.959,-7.659,2.086,True
+CHN→AUS 2020,pre 2019 only,Sugar,1,183.36,5.951,0.725,2.016,-4.364,-7.246,2.016,False
+CHN→AUS 2020,pre 2019 only,Beef,4,144.255,11.111,-1.426,0.163,-2.069,-22.22,0.163,True
+CHN→AUS 2020,pre 2019 only,Wine,3,135.528,17.083,0.033,-0.65,0.404,16.5,-0.65,True
+CHN→AUS 2020,pre 2019 only,Sawn timber,2,20.518,15.242,-1.684,,-1.961,,-1.961,True
+CHN→AUS 2020,pre 2019 only,Crustaceans/lobster,2,10.501,71.524,0.337,,0.251,,0.251,True
+CHN→CAN canola 2019,3-yr pre,Canola seed,1,2116.992,19.812,0.592,0.594,0.809,-0.053,0.594,True
+CHN→CAN canola 2019,main,Canola seed,1,2519.883,23.201,0.587,0.7,0.82,-2.989,0.7,True
+CHN→CAN canola 2019,post 2019 only,Canola seed,1,2886.756,26.579,0.151,0.186,0.238,-1.399,0.186,True
+US→CAN Sec.232 2018,3-yr pre,Steel,55,680.319,16.358,-1.599,,-2.595,,-2.595,True
+US→CAN Sec.232 2018,3-yr pre,Aluminium,18,337.193,10.474,0.168,,0.136,,0.136,True
+US→CAN Sec.232 2018,3-yr pre,Steel products,47,220.368,20.81,-0.057,,-0.124,,-0.124,True
+US→CAN Sec.232 2018,main,Steel,57,663.405,20.975,-0.126,,-0.791,,-0.791,True
+US→CAN Sec.232 2018,main,Aluminium,20,412.228,12.365,0.113,,0.121,,0.121,True
+US→CAN Sec.232 2018,main,Steel products,42,225.838,22.156,-0.076,,-0.139,,-0.139,True
+US→CAN Sec.232 2018,post 2018 only,Steel,52,547.758,17.027,-0.235,,-0.781,,-0.781,True
+US→CAN Sec.232 2018,post 2018 only,Aluminium,15,392.925,18.941,0.182,,0.175,,0.175,True
+US→CAN Sec.232 2018,post 2018 only,Steel products,39,191.559,20.369,-0.017,,-0.053,,-0.053,True

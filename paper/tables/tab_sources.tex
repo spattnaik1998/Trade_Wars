@@ -1,0 +1,27 @@
+\begin{table}[H]
+\caption{Data sources. All series are public. BACI is the backbone for exposure and redirection; the
+Census records carry the duty paid on every US import line; the monthly partner series extend the
+analysis past BACI's last year (2024).}
+\label{tab:sources}
+\footnotesize
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}p{2.5cm}p{4.1cm}p{2.6cm}p{3.6cm}@{}}
+\toprule
+Input & Source and series & Coverage & Used for \\
+\midrule
+Bilateral trade, HS6 & CEPII BACI, HS92, version 202601; value (US\$ thousand) and quantity (tonnes) & 2012--2024, annual & Exposure index, lost-market episodes, coercion cases, DiD \\[2pt]
+US imports, HS10 & US Census International Trade API; customs value, first quantity, calculated duty, by origin & Jan 2016--Jul 2026, monthly; Canada, China, Australia & Effective tariffs, pass-through, event study \\[2pt]
+US import prices & BLS import price indexes by locality of origin, via FRED & 2010--Aug 2026, monthly & Who pays \\[2pt]
+Partner exports, HS6 & UN Comtrade (reporter data), Canada and Australia; value and net weight & Jan 2023--Jul 2026, monthly & 2025--26 shocks, reopening \\[2pt]
+China's imports, HS4 & UN Comtrade (China as reporter) & Jan 2017--Dec 2024, monthly & Backfilling \\[2pt]
+Australian exports, SITC & ABS \texttt{MERCH\_EXP} by destination (A\$) & Jan 2016--Jul 2026, monthly & 2020 case values \\[2pt]
+Canadian trade by partner & Statistics Canada table 12-10-0011 & monthly & Aggregate checks \\[2pt]
+Production & FAOSTAT Crops and livestock products (QCL), release of 31 Dec 2025 & 2008--2024 & Supply adjustment \\[2pt]
+Differentiation & Rauch (1999), conservative; WITS HS1992--SITC Rev.~2 concordance & time-invariant & Exposure index, features \\[2pt]
+Gravity & CEPII Gravity, version 202211 & 2021 cross-section & Features \\[2pt]
+Macro context & World Bank WDI; BEA International Transactions & 1999--2025, annual & Context (Section~\ref{subsec:res_context}) \\[2pt]
+Policy events & PIIE trade-war timeline; MOFCOM notices; US Studies Centre tracker; press & 2018--2026 & Event dates (Table~\ref{tab:events}) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

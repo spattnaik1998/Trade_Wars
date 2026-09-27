@@ -1,0 +1,25 @@
+event_id,sender,target,measure,abs_sitc,hs_prefix,start,end,rate,confidence,source,in_window
+US232_2018_METALS,USA,CAN,Sec. 232 steel 25% / aluminium 10%,,"72,73,76",2018-06-01,2019-05-20,25%/10%,high,PIIE Trump trade war timeline (2018-19),True
+CHN_AUS_BEEF,CHN,AUS,Abattoir licence suspensions,011,"0201,0202",2020-05-12,2024-06-01,licence bans,medium,USSC; DFAT,True
+CHN_AUS_BARLEY,CHN,AUS,AD/CVD duties 80.5%,043,1003,2020-05-19,2023-08-05,80.5%,high,MOFCOM notices; USSC,True
+CHN_AUS_COAL,CHN,AUS,Informal import ban,321,2701,2020-10-01,2023-01-01,informal ban,medium,USSC,True
+CHN_AUS_COTTON,CHN,AUS,Informal import ban,263,5201,2020-10-01,2023-01-01,informal ban,medium,USSC,True
+CHN_AUS_LOGS,CHN,AUS,Timber/log biosecurity suspensions,247,4403,2020-10-31,2023-05-01,suspension,medium,USSC,True
+CHN_AUS_COPPER,CHN,AUS,Informal restriction on copper ores,283,2603,2020-11-01,2023-01-01,informal ban,low,media reports,True
+CHN_AUS_LOBSTER,CHN,AUS,Customs holds / informal ban,036,0306,2020-11-06,2024-12-20,informal ban,medium,USSC; ABC News (Oct 2024),True
+CHN_AUS_WINE,CHN,AUS,AD/CVD duties 116-218%,112,2204,2020-11-28,2024-03-29,116-218%,high,MOFCOM notices; USSC,True
+CHN_AUS_SUGAR,CHN,AUS,Informal restriction,061,1701,2020-11-06,2023-01-01,informal ban,low,media reports,True
+PLACEBO_IRONORE,CHN,AUS,PLACEBO: never restricted,281,2601,2020-11-06,2023-01-01,none,placebo,control product,True
+CHN_CAN_CANOLA_I,CHN,CAN,"Canola seed import suspensions (Richardson, Viterra)",,1205,2019-03-01,2022-05-01,licence revocations,low,media reports,True
+CHN_CAN_MEAT_2019,CHN,CAN,Suspension of Canadian meat imports,,"0201,0202,0203",2019-06-25,2019-11-05,suspension,medium,media reports,True
+CAN_CHN_EV_2024,CAN,CHN,100% surtax on Chinese EVs; 25% steel/aluminium,,"870380,72,76",2024-10-01,,100%/25%,high,Finance Canada,True
+CHN_CAN_CANOLA_II,CHN,CAN,"100% on canola oil & meal, peas; 25% pork & aquatic products",,"1514,2306,071310,0203,0303,0304,0306,0307",2025-03-20,,100%/25%,high,MOFCOM (8 Mar 2025),True
+CHN_CAN_CANOLA_SEED,CHN,CAN,Provisional anti-dumping deposit on canola seed 75.8%,,1205,2025-08-14,,75.8%,high,MOFCOM,True
+US_IEEPA_CAN,USA,CAN,"IEEPA 'fentanyl' tariff, non-USMCA goods 25% (35% from 1 Aug 2025)",,ALL,2025-03-04,2026-02-20,25-35%,high,PIIE timeline; SCOTUS ruling 20 Feb 2026,True
+US232_2025_METALS,USA,"CAN,AUS",Sec. 232 steel & aluminium 25% (50% from 4 Jun 2025),,"72,73,76",2025-03-12,,25-50%,high,PIIE timeline,True
+US232_2025_AUTOS,USA,"CAN,AUS",Sec. 232 autos 25% (parts from 3 May 2025),,"8703,8708",2025-04-03,,25%,high,PIIE timeline,True
+US_RECIP_AUS,USA,AUS,IEEPA 'reciprocal' baseline 10%,,ALL,2025-04-05,2026-02-20,10%,high,PIIE timeline; SCOTUS ruling,True
+US232_COPPER,USA,"CAN,AUS",Sec. 232 copper 50%,,"7403,7407,7408,7409,7411",2025-08-01,,50%,medium,PIIE timeline,True
+US232_LUMBER,USA,CAN,Sec. 232 softwood lumber 10%,,4407,2025-10-14,,10%,medium,PIIE timeline,True
+CAN_US_RETAL_2025,CAN,USA,Counter-tariffs 25% (most removed 1 Sep 2025),,LIST,2025-03-04,2025-09-01,25%,high,Finance Canada; PIIE,True
+US338_CAN,USA,CAN,Sec. 338 tariffs 50% (after data freeze),,LIST,2026-08-22,,50%,high,PIIE timeline,False

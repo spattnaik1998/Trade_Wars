@@ -1,0 +1,39 @@
+# ---- secrets
+.env
+*.env
+!.env.example
+
+# ---- large raw downloads (see README, "Data not in the repository")
+Raw/BACI_HS92_V202601.zip
+Raw/Gravity_csv_V202211.zip
+Raw/Production_Crops_Livestock_E_All_Data_(Normalized).zip
+Raw/Production_Crops_Livestock_E_All_Data_(Normalized)/
+Raw/WITSAPI_UserGuide.pdf
+nb01_outputs_part1/data/raw_api/census/census_imports_hs10.parquet
+nb01_outputs_part1/data/raw_api/comtrade/comtrade_aus_monthly_hs6.parquet
+nb01_outputs_part1/data/raw_api/comtrade/comtrade_can_monthly_hs6.parquet
+nb02_outputs/data/processed/census_hs10_yoy_panel.parquet
+*.zip
+!Raw/MCS2026_Mineral_Industry_Trends_and_Salient_Statistics.zip
+
+# ---- LaTeX build files
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+
+# ---- Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- OS
+.DS_Store
+Thumbs.db
+desktop.ini
+nb01_outputs_part1/data/raw_api/comtrade/

@@ -1,0 +1,4 @@
+event,lines,actual_success_w,predicted_w,actual_success_lines,predicted_lines,excess_w,excess_95CI
+CHN→AUS 2020,21.0,0.951,0.314,0.381,0.223,0.637,"[+0.10, +0.78]"
+CHN→CAN canola 2019,1.0,1.0,0.091,1.0,0.091,0.909,n/a (<3 lines)
+US→CAN Sec.232 2018,119.0,0.011,0.019,0.076,0.033,-0.008,"[-0.02, +0.01]"

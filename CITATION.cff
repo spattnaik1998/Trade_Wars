@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Who Can Walk Away? Export Dependence, Coercion and the Search for Other Buyers in Canada and Australia"
+authors:
+  - family-names: Pattnaik
+    given-names: Sarthak
+    orcid: "https://orcid.org/0009-0004-4994-4800"
+    affiliation: "Department of Computer Science, Metropolitan College, Boston University"
+  - family-names: Jain
+    given-names: Chhayank
+    orcid: "https://orcid.org/0009-0006-6831-426X"
+    affiliation: "Department of Computer Science, Metropolitan College, Boston University"
+  - family-names: Pinsky
+    given-names: Eugene
+    orcid: "https://orcid.org/0000-0002-3836-1851"
+    affiliation: "Department of Computer Science, Metropolitan College, Boston University"
+    email: epinsky@bu.edu
+date-released: 2026-09-27
+license: MIT
+repository-code: "https://github.com/spattnaik1998/Trade_Wars"
+keywords: [trade coercion, trade war, export dependence, tariff pass-through, Canada, Australia]

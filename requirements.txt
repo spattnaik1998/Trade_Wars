@@ -1,0 +1,15 @@
+# Tested with Python 3.11. Versions are those used to produce the results in the paper.
+pandas>=2.2          # tested 3.0.2
+numpy>=1.26          # tested 2.4.4
+pyarrow>=15          # tested 25.0.1
+matplotlib>=3.8      # tested 3.10.9
+scikit-learn>=1.4    # tested 1.8.0
+lightgbm>=4.3        # tested 4.7.0
+shap>=0.45           # tested 0.51.0
+pyfixest>=0.40       # tested 0.60.0
+scipy>=1.11          # tested 1.17.1
+openpyxl>=3.1        # reads the uncertainty-index spreadsheets
+requests>=2.31       # notebook 01 API calls
+python-dotenv>=1.0   # notebook 01 reads API keys from .env
+nbformat>=5.9
+jupyter

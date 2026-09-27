@@ -1,0 +1,13 @@
+result,value,detail
+Share of ordinary lost markets re-sold ≥ half (main outcome),23%,"n = 2,224, 2014–2023"
+Farm lost-market episodes coinciding with a ≥20% production fall,17%,n = 96
+ML: AUC for 're-sold ≥ half' on unseen product families,0.67,95% CI 0.64–0.69; logistic 0.69
+CHN→AUS 2020: excess success vs model (tonne-weighted),+64%,"95% CI [+0.10, +0.78]; 21 HS6 lines"
+CHN→CAN canola 2019: excess success vs model (tonne-weighted),+91%,95% CI n/a (<3 lines); 1 HS6 lines
+US→CAN Sec.232 2018: excess success vs model (tonne-weighted),-1%,"95% CI [-0.02, +0.01]; 119 HS6 lines"
+DiD CHN→AUS 2020: tonnes to coercer / to rest of world,-96% / +17%,"PPML, 2021–2022 vs base year"
+DiD CHN→AUS 2020 (non-farm treated only): tonnes to coercer / to rest of world,-96% / +14%,"PPML, 2021–2022 vs base year"
+DiD US→CAN Sec.232 2018: tonnes to coercer / to rest of world,-7% / -7%,"PPML, 2018–2019 vs base year"
+RI p-value: targeted AUS lines' fall in tonnes to China,0.000,"median -98%, 17 lines"
+RI p-value: targeted AUS lines' rise in tonnes to rest of world,0.249,median +6%
+Success rate across 27 episode definitions,19%–28%,baseline 23%

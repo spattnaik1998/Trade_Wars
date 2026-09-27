@@ -1,0 +1,7 @@
+cv,model,AUC,Brier,base_rate,Spearman,AUC_95CI
+grouped by HS4,LightGBM classifier,0.668,0.18,0.232,,"[0.641, 0.694]"
+grouped by HS4,Logistic regression,0.687,0.168,0.232,,
+grouped by HS4,LightGBM regressor (y_star),,,,0.074,
+random,LightGBM classifier,0.705,0.169,0.232,,
+random,Logistic regression,0.707,0.164,0.232,,
+random,LightGBM regressor (y_star),,,,0.167,

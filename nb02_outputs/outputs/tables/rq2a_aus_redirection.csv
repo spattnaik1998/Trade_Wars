@@ -1,0 +1,11 @@
+event,sitc,product,start,window_end,confidence,price_series,pre_china_share,china_pre_aud_m_per_month,china_post_aud_m_per_month,china_change_pct,china_loss_measurable,redirection_deflated,redirection_nominal,ml_ridge,ml_gbm,ml_holdout_err_ridge,ml_holdout_err_gbm,ml_reliable
+CHN_AUS_BEEF,011,Beef,2020-05,2022-04,medium,PBEEFUSDM,25.2,236.3,141.2,-40.0,True,-1.28,-0.92,-1.27,-0.99,0.16,0.15,True
+CHN_AUS_BARLEY,043,Barley,2020-05,2022-04,high,PBARLUSDM,50.5,42.8,6.2,-86.0,True,2.0,3.85,4.27,1.27,0.79,1.69,False
+CHN_AUS_COAL,321,Coal,2020-10,2022-09,medium,PCOALAUUSDM,23.7,947.5,21.3,-98.0,True,-0.85,4.75,-0.45,2.95,0.14,0.37,False
+CHN_AUS_COTTON,263,Cotton,2020-10,2022-09,medium,PCOTTINDUSDM,62.8,33.2,9.0,-73.0,True,3.89,7.44,0.05,2.08,1.59,0.99,False
+CHN_AUS_LOGS,247,Logs/timber,2020-10,2022-09,medium,PLOGSKUSDM,93.1,47.4,4.0,-92.0,True,0.25,0.23,0.17,0.23,0.26,0.14,True
+CHN_AUS_COPPER,283,Copper ores,2020-11,2022-10,low,PCOPPUSDM,33.0,197.3,6.1,-97.0,True,0.07,1.19,0.65,1.01,0.22,0.23,True
+CHN_AUS_LOBSTER,036,Lobster & crustaceans,2020-11,2022-10,medium,PSHRIUSDM,76.3,51.8,7.7,-85.0,True,0.46,0.5,0.29,0.68,1.01,0.73,False
+CHN_AUS_WINE,112,Wine & alcoholic bev.,2020-11,2022-10,high,none (nominal),36.7,101.6,7.4,-93.0,True,0.18,0.18,-0.25,0.11,0.14,0.26,True
+CHN_AUS_SUGAR,061,Sugar,2020-11,2022-10,low,none (nominal),14.8,2.4,1.6,-33.0,False,,,4.73,5.15,0.41,0.41,False
+PLACEBO_IRONORE,281,Iron ore (placebo),2020-11,2022-10,placebo,PIORECRUSDM,81.1,7398.2,9683.1,31.0,False,,,-7.75,,0.08,0.13,False

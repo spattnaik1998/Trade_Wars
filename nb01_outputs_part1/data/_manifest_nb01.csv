@@ -1,0 +1,15 @@
+path,size_mb,rows,cols
+data/raw_api/abs/abs_merch_exp.parquet,5.24,1988672,11.0
+data/raw_api/abs/abs_merch_imp.parquet,5.15,1962527,11.0
+data/raw_api/bea/bea_ita.csv,0.72,5836,
+data/raw_api/census/census_exports_hs6.parquet,9.18,1525962,5.0
+data/raw_api/census/census_imports_hs10.parquet,72.45,3423842,11.0
+data/raw_api/comtrade/comtrade_aus_monthly_hs6.parquet,95.2,3656102,15.0
+data/raw_api/comtrade/comtrade_can_monthly_hs6.parquet,120.53,5556212,15.0
+data/raw_api/comtrade/comtrade_chn_imports_shock_hs4.parquet,1.64,54378,15.0
+data/raw_api/concordance/hs92_to_sitc2.csv,0.06,5017,
+data/raw_api/concordance/wits_H0_to_S2_raw.csv,0.47,5017,
+data/raw_api/fred/fred_search_import_prices.csv,0.12,431,
+data/raw_api/fred/fred_series_long.parquet,0.09,20000,3.0
+data/raw_api/statcan/statcan_12100011_trade_principal_partners_monthly.csv,6.52,51939,
+data/raw_api/wdi/wdi_long.csv,3.7,83475,

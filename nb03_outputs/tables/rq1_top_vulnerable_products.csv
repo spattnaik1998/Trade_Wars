@@ -1,0 +1,31 @@
+reporter,k,desc,exports_usd_m,top_dest_iso,top_share,rep_share_in_buyer,outside_room,rauch,vuln_index
+AUS,300290,"Toxins, cultures of micro-organisms (excluding yeasts) and similar products",1291.0,USA,0.76181525,0.013005148,4.965807479323352,n,0.7752815190991388
+AUS,711590,"Metal: precious or metal clad with precious metal, other than that of item no. 7115.10",958.0,USA,0.9966263,0.15208595,1.4592664475252846,n,0.7480680061823802
+AUS,851220,"Lighting or visual signalling equipment: electrical, of a kind used on motor vehicles (excluding articles of heading no. 8539)",54.0,USA,0.5748805,0.00619314,5.822205012462664,n,0.7343232501655994
+AUS,030349,"Fish: tuna, frozen, n.e.s. in item no. 0303.4 (excluding fillets, livers, roes and other fish meat of heading no. 0304)",78.0,JPN,0.93244976,0.18405305,1.9975919266157458,n,0.7304592625303599
+AUS,284420,"Uranium: enriched in U235, plutonium, their compounds, alloys dispersions (including cermets), ceramic products and mixtures containing uranium enriched in U235, plutonium or compounds of these products",115.0,KOR,0.72545964,0.06387178,4.2588304066331135,n,0.7304040627069993
+AUS,720823,"Iron or non-alloy steel: in coils, flat-rolled, width 600mm or more, hot-rolled, thickness of 3mm or more but less than 4.75mm, other than minimum yield point of 355MPa",84.0,ITA,0.67265546,0.039771218,4.866183687535343,n,0.7280856701258556
+CAN,870431,"Vehicles: spark-ignition internal combustion piston engine, for transport of goods, (of a g.v.w. not exceeding 5 tonnes), nes in item no 8704.1",2663.0,USA,0.9920886,0.10675784,2.255460163581674,n,0.7274774774774775
+AUS,880330,Aircraft and spacecraft: parts of aeroplanes or helicopters n.e.s. in heading no. 8803,565.0,USA,0.5651679,0.024692275,4.62057479736392,n,0.7264848752483992
+AUS,410422,"Leather: bovine, without hair on, pre-tanned, (not vegetable pre-tanned), but not further prepared, whether or not split, excluding leather of heading no. 4108 and 4109",220.0,CHN,0.744441,0.10114491,2.754730403298499,n,0.7259328770147936
+AUS,190110,"Food preparations: of flour, meal, starch, malt extract or milk products, for infant use, put up for retail sale",199.0,CHN,0.5264809,0.025942555,3.608825658927885,n,0.7255464782512696
+CAN,681099,"Cement, concrete or artificial stone: articles (other than prefabricated structural components for building or civil engineering), whether or not reinforced, n.e.s. in heading no. 6810",146.0,USA,0.9712879,0.05717841,3.0128615930865035,n,0.7244012304987915
+CAN,391810,"Floor, wall or ceiling coverings: of polymers of vinyl chloride, whether or not self-adhesive, in rolls or in the form of tiles",77.0,USA,0.97097296,0.01523722,4.468448956825669,n,0.7221489782465392
+CAN,940161,"Seats: with wooden frames, upholstered, (excluding medical, surgical, dental, veterinary or barber furniture)",261.0,USA,0.98555064,0.031223534,3.9700686016660676,n,0.722094045264777
+CAN,850423,"Electrical transformers: liquid dielectric, having a power handling capacity exceeding 10,000kVA",120.0,USA,0.9985389,0.05902678,3.6787282758063857,n,0.7211052515930565
+CAN,730620,"Iron or steel: casing and tubing of a kind used in drilling for oil and gas, n.e.s.",328.0,USA,0.9984577,0.19795628,0.8809321806057159,n,0.7184684684684685
+CAN,060310,"Flowers, cut: flowers, buds of a kind suitable for bouquets or for ornamental purposes, fresh",104.0,USA,0.9998683,0.04207468,4.213920729198119,n,0.7172050098879368
+CAN,940350,"Furniture: wooden, for bedroom use",152.0,USA,0.9886312,0.0387013,3.9691820147774886,n,0.7169303449791254
+AUS,902140,Hearing aids (excluding parts and accessories),398.0,USA,0.71026504,0.11812625,2.5432581825871794,n,0.7140097151689114
+CAN,731700,"Iron or steel: nails, tacks, drawing pins, corrugated nails, staples (not those of heading no. 8305) and the like, with heads of other material or not, but excluding articles with heads of copper",82.0,USA,0.97571373,0.06171279,3.3046694392114917,n,0.7137991650186772
+AUS,854380,"Electrical machines and apparatus: having individual functions, n.e.s. in heading no. 8543",117.0,USA,0.4489741,0.0031951647,5.792984873745261,n,0.7113601236476043
+CAN,940340,"Furniture: wooden, for kitchen use",443.0,USA,0.990577,0.15120639,2.583568780691368,n,0.7069874752801583
+CAN,850421,"Electrical transformers: liquid dielectric, having a power handling capacity not exceeding 650kVA",116.0,USA,0.9848044,0.11756282,2.9703990114582277,n,0.7028125686662272
+CAN,850422,"Electrical transformers: liquid dielectric, having a power handling capacity exceeding 650kVA but not exceeding 10,000kVA",86.0,USA,0.9887369,0.08891638,3.4252871774211684,n,0.702537903757416
+AUS,930690,Ammunition: n.e.s. in chapter 93,55.0,POL,0.4168763,0.010552504,4.806609477574173,n,0.7011481563258998
+AUS,010119,"Horses: live, other than pure-bred breeding animals",108.0,HKG,0.55524874,0.071941234,2.8613349712223353,n,0.7008721572090969
+CAN,720712,"Iron or non-alloy steel: semi-finished products of iron or non-alloy steel: containing by weight less than 0.25% of carbon, of rectangular (other than square) cross-section",175.0,USA,0.99974793,0.059082817,4.245663907139895,n,0.7006701823774995
+AUS,261610,Silver ores and concentrates,51.0,CHN,0.9539411,0.016236309,3.138212318519683,r,0.6992161625082799
+CAN,940320,"Furniture: metal, other than for office use",629.0,USA,0.9672071,0.08400371,3.246304891000983,n,0.6972643375082399
+AUS,051199,Animal products: n.e.s. in chapter 5,133.0,USA,0.60492945,0.11022856,2.729481761606375,n,0.6971185692205785
+CAN,841590,"Air conditioning machines: with motor driven fan and elements for temperature control, parts thereof",333.0,USA,0.96339947,0.034376778,4.137727434952836,n,0.6969896725994287

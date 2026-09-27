@@ -1,0 +1,4 @@
+model,R2,MAE,Spearman,AUC
+LightGBM,-0.112,0.78,0.056,
+Ridge (linear),0.001,0.751,0.027,
+LightGBM classifier (success),,,,0.651

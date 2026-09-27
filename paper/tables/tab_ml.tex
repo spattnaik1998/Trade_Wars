@@ -1,0 +1,48 @@
+\begin{table}[H]
+\caption{What predicts re-selling at least half of a lost market. Panel A: out-of-fold performance on the
+2,224 ordinary episodes (base rate 23.2\%); the 95\% interval resamples HS4 families. Brier is the mean
+squared error of the predicted probability; Spearman is the rank correlation of the regressor with $y^{*}$.
+Panel B: linear probability model, percentage points per standard deviation of each predetermined
+feature (binary variables: per unit), with year and HS-section fixed effects, standard errors clustered
+by HS4; all 24 features are included, a subset is shown. ***, **, * denote $p<0.01$, $0.05$, $0.10$.
+Source: authors' calculations.}
+\label{tab:ml}
+\footnotesize
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}llrcrr@{}}
+\multicolumn{6}{@{}l}{\emph{Panel A. Cross-validated performance}} \\
+\toprule
+Folds & Model & AUC & 95\% CI & Brier & Spearman \\
+\midrule
+grouped by HS4 & LightGBM classifier & 0.668 & [0.641; 0.694] & 0.180 & -- \\
+grouped by HS4 & Logistic regression & 0.687 &  & 0.168 & -- \\
+grouped by HS4 & LightGBM regressor (y\_star) & -- &  & -- & 0.074 \\
+random & LightGBM classifier & 0.705 &  & 0.169 & -- \\
+random & Logistic regression & 0.707 &  & 0.164 & -- \\
+random & LightGBM regressor (y\_star) & -- &  & -- & 0.167 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+
+\vspace{6pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrr@{}}
+\multicolumn{3}{@{}l}{\emph{Panel B. Linear probability model}} \\
+\toprule
+Feature (measured in $t-2$, $t-1$) & pp & (s.e.) \\
+\midrule
+Buyer's share of our exports & $-$8.1*** & (1.3) \\
+Price premium at lost buyer (log) & +4.2*** & (1.0) \\
+Our rest-of-world volume trend (pre) & +2.5*** & (0.9) \\
+Differentiation (Rauch) & $-$2.4* & (1.3) \\
+Our share of buyer's imports & $-$1.7 & (1.3) \\
+Room in markets outside the buyer & +1.0 & (2.0) \\
+Demand growth outside the buyer & +0.7 & (1.1) \\
+Distance to lost buyer (log) & +0.8 & (3.1) \\
+Size of lost market (log \$) & $-$0.7 & (1.2) \\
+Farm product (FAOSTAT-matched) & +4.6 & (6.7) \\
+Reporter is Canada & +2.7 & (3.0) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

@@ -1,0 +1,25 @@
+,label,mean_abs_shap_logodds,direction_rho
+dep_share,Buyer's share of our exports,0.6323,-0.8435
+row_trend,Our rest-of-world volume trend (pre),0.3809,0.9591
+log_dist,Distance to lost buyer (log),0.3166,0.7694
+uv_ratio,Price premium at lost buyer (log),0.27,0.7579
+section_code,HS section,0.2005,0.1313
+outside_room,Room in markets outside the buyer,0.1864,0.8703
+n_exporters,Number of world exporters,0.1665,-0.7428
+tot_trend,Our total volume trend (pre),0.1388,-0.4717
+hhi_exp,World exporter concentration,0.136,-0.0384
+other_hhi,Concentration of other buyers,0.1228,0.1791
+rep_share_in_buyer,Our share of buyer's imports,0.1178,-0.417
+buyer_n_suppliers,Buyer's number of suppliers,0.1151,-0.4948
+n_other_buyers,Number of other buyers already,0.1141,0.073
+rep_world_share,Our world market share,0.1067,-0.3204
+contig,Lost buyer is a neighbour,0.0938,-0.7495
+log_pre_v,Size of lost market (log $),0.0935,-0.5418
+outside_growth,Demand growth outside the buyer,0.0821,0.0962
+rauch_num,Differentiation (Rauch),0.0655,-0.7738
+buyer_supplier_hhi,Buyer's supplier concentration,0.0637,-0.2163
+t,Year,0.0531,-0.2774
+fta_wto,Trade agreement with buyer,0.0171,-0.761
+is_CAN,Reporter is Canada,0.0158,-0.7807
+comlang_off,Common language with buyer,0.0091,-0.4464
+log_supply_chg,"Own production change (farm, log)",0.0072,0.8162
