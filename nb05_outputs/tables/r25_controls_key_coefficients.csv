@@ -1,0 +1,13 @@
+,(1) NB04 baseline,(2) + explicit controls,"(3) + rep×year, buyer, HS2 FE","(4) + buyer×year, HS2×year FE","(5) as (4), outcome y* (continuous)"
+Buyer's share of our exports,-0.081*** (0.013),-0.081*** (0.013),-0.076*** (0.014),-0.071*** (0.017),+0.079** (0.038)
+Differentiation (Rauch),-0.024* (0.013),-0.023* (0.013),-0.022 (0.018),-0.015 (0.023),-0.048 (0.052)
+Price premium at lost buyer (log),+0.042*** (0.010),+0.040*** (0.010),+0.035*** (0.011),+0.029** (0.012),-0.045 (0.031)
+Our rest-of-world volume trend (pre),+0.025*** (0.009),+0.027*** (0.010),+0.023** (0.010),+0.024* (0.012),+0.065** (0.031)
+Bilateral exchange rate change (nominal),—,-0.026 (0.022),+0.018 (0.037),—,—
+Bilateral real exchange rate change,—,+0.011 (0.023),-0.010 (0.033),—,—
+Reporter currency vs US$ change,—,+0.013 (0.072),—,—,—
+World price change of the product (log),—,+0.089*** (0.010),+0.086*** (0.010),+0.069*** (0.012),+0.245*** (0.031)
+Buyer's total imports change (log),—,+0.004 (0.009),+0.002 (0.011),+0.017 (0.015),+0.030 (0.036)
+Distance × oil-price change (shipping proxy),—,-0.078 (0.053),+0.009 (0.072),-0.087 (0.144),-0.115 (0.317)
+N,"2,196","2,196","2,164","1,804","1,804"
+R²,0.121,0.163,0.237,0.514,0.513

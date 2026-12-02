@@ -1,0 +1,5 @@
+event,outcome,treated,control,wald_chi2,wald_df,wald_p,pre_slope,pre_slope_se,pre_slope_p,max_abs_pre,post_effect_pct,post_effect_trend_adjusted_pct
+CHN→AUS 2020,to coercer,17,244,6937.7975,7,0.0,-0.059,0.0105,0.0,0.4516,-95.7221,-95.0424
+CHN→AUS 2020,to rest of world,17,244,680.901,7,0.0,-0.0359,0.0142,0.0114,0.1835,16.6045,27.547
+US→CAN Sec.232 2018,to coercer,216,2104,25.0005,5,0.0001,-0.05,0.0215,0.0197,0.1972,-6.6638,0.6107
+US→CAN Sec.232 2018,to rest of world,216,2104,16.0476,5,0.0067,-0.1527,0.0978,0.1187,1.4055,-6.5147,17.544

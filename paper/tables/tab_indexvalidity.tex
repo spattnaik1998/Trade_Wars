@@ -1,0 +1,26 @@
+\begin{table}[H]
+\revcolorB
+\caption{Does the 2017--19 vulnerability index predict which lost markets were not replaced? Sample: 1{,}112 Canadian and Australian products whose volume to their 2017--19 largest buyer fell by at least half by 2022--24. Failure: less than half of the lost volume re-sold elsewhere ($y^{*}<0.5$). AUC of each index for failure; 95\% interval from 500 bootstrap draws. Fitted logit weights, normalised: dependence +0.60, replaceability -0.06, thin outside market +0.06, differentiation +0.28. Source: authors' calculations from BACI.}
+\label{tab:indexvalidity}
+\footnotesize
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrcrr@{}}
+\toprule
+Index & AUC & 95\% CI & Failure rate, least vulnerable fifth & most vulnerable fifth \\
+\midrule
+Equal weights (baseline) & 0.587 & [0.541; 0.628] & 73\% & 89\% \\
+Dependence only & 0.616 & [0.573; 0.656] & 70\% & 90\% \\
+Replaceability only & 0.471 & [0.425; 0.517] & 81\% & 75\% \\
+Thin outside market only & 0.512 & [0.468; 0.551] & 78\% & 81\% \\
+Differentiation only & 0.566 & [0.527; 0.605] & 75\% & 85\% \\
+Drop dependence & 0.511 & [0.468; 0.552] & 79\% & 81\% \\
+Drop replaceability & 0.608 & [0.564; 0.646] & 74\% & 89\% \\
+Drop thin outside market & 0.578 & [0.538; 0.620] & 72\% & 85\% \\
+Drop differentiation & 0.584 & [0.534; 0.623] & 73\% & 84\% \\
+First principal component weights & 0.553 & [0.509; 0.597] & 74\% & 82\% \\
+Geometric mean & 0.583 & [0.540; 0.626] & 73\% & 87\% \\
+Weights fitted by logit (grouped CV) & 0.611 & [0.570; 0.651] & 70\% & 85\% \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

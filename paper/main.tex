@@ -24,6 +24,26 @@
 % placeholder can survive into a submission unnoticed.
 \newcommand{\todo}[1]{{\color[HTML]{C2410C}[#1]}}
 
+% ---- Revision markup (first revision, Economies) --------------------------------
+% Text added or rewritten in response to the reviewers is coloured by the comment that
+% prompted it: blue = Reviewer 1, red = Reviewer 2, purple = both. Set \revisionfalse to
+% print the clean version in black.
+\newif\ifrevision \revisiontrue
+\definecolor{revone}{HTML}{1F5FBF}
+\definecolor{revtwo}{HTML}{B4232A}
+\definecolor{revboth}{HTML}{7B3FA0}
+\ifrevision
+  \newcommand{\rA}[1]{{\color{revone}#1}}
+  \newcommand{\rB}[1]{{\color{revtwo}#1}}
+  \newcommand{\rAB}[1]{{\color{revboth}#1}}
+  \newcommand{\revcolorB}{\color{revtwo}}
+\else
+  \newcommand{\rA}[1]{#1}
+  \newcommand{\rB}[1]{#1}
+  \newcommand{\rAB}[1]{#1}
+  \newcommand{\revcolorB}{}
+\fi
+
 % Figure search path: project root and figures/ subfolder
 \graphicspath{{./}{figures/}}
 %=================================================================
@@ -42,19 +62,19 @@ Metropolitan College, Boston University, Boston, MA 02215 USA}
 
 \corres{Correspondence: epinsky@bu.edu}
 
-\abstract{Canada and Australia each depend on one large buyer, and between 2018 and 2026 that buyer
-used its market against them. We test the claims of Keynes and Bown's \emph{How to Win a Trade War} with
-product-level trade in tonnes for 2012--2024, US customs records of duties paid through July 2026, and
-FAOSTAT production data. Across 2{,}224 ordinary lost markets, only 23\% re-sold at least half of the lost
-volume within two years (34\% of exchange-traded commodities, 20\% of differentiated goods), and the lost
-buyer's share of the exporter's sales best predicts failure. China's 2020 restrictions cut targeted
-Australian products' tonnes to China by 96\% relative to other exposed products and raised their tonnes
-elsewhere by 17\%. Coal, copper ores and barley found other buyers; wine found none. Weighted by tonnes,
-95\% of the lost volume was in products that re-sold at least half, against 31\% predicted for ordinary
-lost markets. US buyers paid the tariffs on Chinese goods, while Canadian exporters absorbed about a
-quarter of the tariffs on theirs. At least 88\% of Canada's most vulnerable exports go mainly to the
-United States. Coercion reshuffles commodity trade; it hurts exporters where the product is
-differentiated and the lost buyer is large.}
+\abstract{\rA{When a dominant buyer stops buying, can an exporter sell elsewhere? We test the claims of
+Keynes and Bown's \emph{How to Win a Trade War} for Canada and Australia, whose largest buyers used their
+markets against them between 2018 and 2026. Using trade in tonnes for 2012--2024, net of changes in
+harvests and world demand, we measure how much of a lost market was sold elsewhere in 2{,}224 ordinary
+cases, a benchmark for three policy shocks. Only 23\% of ordinary lost markets
+were at least half replaced within two years: 34\% for exchange-traded commodities, 20\% for
+differentiated goods. The larger the lost buyer's share of the exporter's sales, the lower the chance of
+replacement}\rB{, also with controls for exchange rates, prices and demand}\rA{. China's 2020 restrictions
+cut targeted Australian products' tonnes to China by 96\% relative to other exposed products and raised
+their tonnes elsewhere by 17\%; coal, copper ores and barley found buyers, wine none.} \rB{In 2025--26
+Canadian exporters absorbed about a quarter of US tariffs, while US buyers paid the tariffs on Chinese
+goods.} \rA{At least 88\% of Canada's most vulnerable exports go mainly to the United States.
+Diversification support does most good for differentiated goods sold to one dominant buyer.}}
 
 \keyword{trade coercion; trade war; export dependence; trade redirection; tariff pass-through;
 difference-in-differences; machine learning; Canada; Australia}
@@ -63,6 +83,14 @@ difference-in-differences; machine learning; Canada; Australia}
 \begin{document}
 
 \maketitle
+
+\ifrevision
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\small\textbf{Revision key.} Text added or
+rewritten in this revision is coloured by the comment that prompted it: \rA{blue for Reviewer 1},
+\rB{red for Reviewer 2} and \rAB{purple for both}. Tables and figures that are new in this revision are
+printed in red.}}
+\vspace{6pt}
+\fi
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Introduction}
@@ -112,18 +140,24 @@ We have four main results. First, lost markets are hard to replace. Only 23\% of
 at least half of the lost volume within two years, 34\% for exchange-traded commodities and 20\% for
 differentiated goods. The strongest predictor of failure is the size of the lost buyer. Each standard
 deviation of the buyer's share in the exporter's sales lowers the probability of success by 8 percentage
-points.
+points\rB{, and by 7 points after controlling for exchange rates, world prices and the buyer's demand and
+adding reporter-, buyer- and chapter-by-year fixed effects}.
 
 Second, China's 2020 restrictions on Australia did what the book predicts for commodities. Relative to
 other products Australia sold to China, targeted products' tonnes to China fell by 96\% in 2021--22 and
-their tonnes to the rest of the world rose by 17\%. Coal re-sold 74\% of the lost volume, copper ores 78\%
+their tonnes to the rest of the world rose by 17\%. \rB{The fall is the same, 97\%, when the targeted
+products are also compared with other countries' sales of the same products to China, which removes
+China's own demand shocks during the pandemic.} Coal re-sold 74\% of the lost volume, copper ores 78\%
 and barley all of it once a 57\% larger harvest is netted out. Wine re-sold none. China, for its part, bought barley from
 Argentina and coal from Russia and Indonesia. Weighted by tonnes, 95\% of the lost volume was in
 products that re-sold at least half, against 31\% predicted for ordinary lost markets.
 
 Third, US buyers paid the tariffs on Chinese goods in both 2018--19 and 2025--26, as other studies find.
-Canadian exporters, by contrast, cut their pre-tariff prices by about a quarter of the tariff in both
-episodes. The exporter with fewer alternatives absorbed part of the tax.
+\rB{Canadian exporters, by contrast, cut their pre-tariff prices in 2025--26, by 28\% of the tariff in the
+baseline estimate and by 17 to 42\% across the seven weighted specifications we estimate. The cut is
+concentrated in the large product lines that carry most of the trade. The baseline estimate for 2018--19 is similar, but the
+lines tariffed in 2018 were already on a different price path before the tariffs, so we do not rely on
+it.} The exporter with fewer alternatives absorbed part of the tax.
 
 Fourth, Canada's exposure is concentrated on one buyer in a way Australia's is not. Under every version of
 the index we tried, at least 88\% of Canada's most vulnerable exports have the United States as their
@@ -132,13 +166,22 @@ market. Canada re-sold almost none of the steel it lost in 2018. In 2025 it redi
 of its lost US sales, mostly exchange-traded metals and crude oil that moved through a pipeline opened a
 year before the tariffs.
 
-The paper makes three contributions. It measures redirection in physical quantities, corrected for the
-exporter's own supply and for world demand, over thousands of lost markets, so that coercion episodes can
-be compared with a benchmark rather than with their own history. It gives causal estimates, with
-randomisation inference, for the most studied episode of Chinese coercion, which earlier work documents
-industry by industry \citep{FergusonWaldronLim2023} or values in aggregate \citep{Wickes2024}. And it
-links tariff incidence to dependence. The same asymmetry that makes a lost market hard to replace also
-makes an exporter absorb a tariff.
+\rB{The paper adds to four literatures. On economic dependence, \citet{Hirschman1945} argued that trade
+gives power to the side whose partner would find it harder to do without it. We measure that asymmetry
+product by product and show that it predicts both whether a lost market is replaced and who pays a
+tariff. On trade coercion, most studies ask whether the sender won concessions
+\citep{Pape1997,Drezner1999} or measure one episode at a time in values. We measure the target's response
+in tonnes and compare it with 2{,}224 lost markets that had nothing to do with coercion, which shows how
+unusual an episode was. We also give causal estimates, with randomisation inference and a triple
+difference, for China's restrictions on Australia, which earlier work documents industry by industry
+\citep{FergusonWaldronLim2023} or in aggregate values \citep{Wickes2024}. On market substitution, studies of sanctions and trade wars document that trade is
+diverted \citep{Haidar2017,CrozetHinz2020,Fajgelbaum2024}. We show how much of a lost market is replaced
+and for which products, after correcting for the exporter's own supply and for world demand. On export
+diversification, the literature measures concentration across products and partners \citep{Cadot2011}.
+Our results show that the concentration that matters for coercion is the share of a product sold to one
+buyer. A simple framework in Section~\ref{sec:method} links these results. An exporter's ability to walk
+away from a buyer depends on how much of its sales that buyer takes and how easily the product can be sold
+to someone else, and the same two properties govern how much of a tariff the exporter absorbs.}
 
 Section~\ref{sec:lit} reviews the literature. Section~\ref{sec:data} describes the data,
 Section~\ref{sec:method} the methods and Section~\ref{sec:results} the results. Section~\ref{sec:discussion}
@@ -323,7 +366,12 @@ In trade, machine learning has been used to select the provisions of trade agree
 \citep{GopinathBatarsehBeckman2020} and to nowcast world trade \citep{ChinnMeunierStumpner2026}. We use it
 for prediction only. The classifier supplies the benchmark against which we compare coercion episodes.
 Because products in the same family share unobserved traits, we validate on held-out product families, as
-\citet{Roberts2017} recommend for grouped data.
+\citet{Roberts2017} recommend for grouped data. \rB{No single learner dominates on tabular data
+\citep{Grinsztajn2022}, so we compare gradient boosting with penalised logistic regression
+\citep{Tibshirani1996}, random forests \citep{Breiman2001}, support vector machines \citep{CortesVapnik1995}
+and a neural network. Because successes are a minority, we report precision--recall measures, which are
+more informative than ROC curves when one class is rare \citep{SaitoRehmsmeier2015}, and the Matthews
+correlation coefficient \citep{ChiccoJurman2020}.}
 
 For causal estimates we follow the gravity literature in estimating trade in levels by Poisson
 pseudo-maximum likelihood, which keeps the zero flows a ban produces
@@ -332,7 +380,10 @@ a single treatment date, so the problems of staggered adoption do not arise
 \citep{CallawaySantAnna2021,Roth2023}, but pre-trends do, and we report them rather than assume them away
 \citep{Freyaldenhoven2019,RambachanRoth2023}. With seventeen treated products, conventional standard errors
 can mislead, so we add randomisation inference in the tradition of \citet{Fisher1935} and
-\citet{Young2019}.
+\citet{Young2019}. \rB{To separate a policy shock from other shocks to the same products in the same
+years, we add a triple difference that uses other exporters of the same products as a further control
+\citep{OldenMoen2022}. For the regressions on observational data we bound the influence of unobserved
+variables with the coefficient-stability method of \citet{Oster2019}.}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Data}
@@ -382,8 +433,8 @@ shares, and the world export shares of the same four countries.
 Quantities are the weak point. BACI estimates a missing quantity where it can, but for some products
 the quantity is missing or recorded in a unit that does not convert to tonnes. We therefore use a
 reporter--product series in any volume calculation only if flows with a recorded quantity account for
-at least 90\% of its export value in every year involved; the difference-in-differences sample of
-Section~\ref{subsec:did} uses 80\%, over a longer span of years.
+at least 90\% of its export value in every year involved; the difference-in-differences sample
+\rA{(Section~\ref{subsec:m_cases})} uses 80\%, over a longer span of years.
 
 \subsection{US Import Records}
 \label{subsec:census}
@@ -497,6 +548,31 @@ uses, so that what matters is how easily a product can be substituted. For an ex
 runs through the product's differentiation. A tonne of barley is a tonne of barley to any maltster; a
 case of a particular wine is not.
 
+\rAB{\paragraph{Why some exporters can walk away.} Suppose an exporter sells $Q$ tonnes of a product, of
+which one buyer takes a share $s$, and that buyer stops buying. To sell the $sQ$ lost tonnes elsewhere,
+the exporter must expand its sales to the rest of the world, which already buys $(1-s)Q$, by the factor
+$s/(1-s)$. If demand for its product elsewhere has price elasticity $\varepsilon$, the price cut needed is
+to a first approximation
+\begin{equation}
+\frac{\Delta p}{p} \approx -\frac{1}{\varepsilon}\,\frac{s}{1-s},
+\label{eq:walkaway}
+\end{equation}
+and the exporter also pays a fixed cost $F$ to find and qualify new buyers. Three predictions follow.
+First, the cut rises steeply with the lost buyer's share. Losing a buyer that took a quarter of sales
+requires a third more sales elsewhere; losing one that took three quarters requires three times as much.
+Second, $\varepsilon$ is high and $F$ low for goods traded on organised exchanges, where any buyer accepts a
+standard grade at the world price, and $\varepsilon$ is low and $F$ high for differentiated goods, which are
+sold through relationships that take time to build \citep{Rauch1999,BesedesPrusa2006}. The room in markets
+outside the lost buyer works through $\varepsilon$ as well, since a small market elsewhere can absorb
+little. Third, if the lost buyer paid more than other customers, the exporter can cut its price some way
+before it falls below what others already pay, so a premium makes redirection easier.
+
+The same two quantities, $s$ and $\varepsilon$, govern who pays a tariff. An exporter whose alternatives are
+poor keeps selling to the taxed market by cutting its price and so absorbs part of the tariff; an exporter
+with good alternatives holds its price and lets its sales fall. The framework therefore predicts that
+dependence on one buyer shows up twice, in quantities when a market is lost and in prices when it is
+taxed.}
+
 These properties organise four questions.
 \begin{description}
 \item[RQ1] Which Canadian and Australian exports, and which imports, are most exposed to a single
@@ -508,8 +584,18 @@ and what predicts success?
 Canadian canola, and US tariffs on Canadian metals) produce more or less redirection than ordinary
 lost markets would predict?
 \end{description}
-RQ1 is answered in Section~\ref{subsec:res_exposure}, RQ3 in Section~\ref{subsec:res_whopays}, RQ2 in
-Section~\ref{subsec:res_redirection} and RQ4 in Section~\ref{subsec:res_cases}.
+\rA{Section~\ref{sec:results} takes them in the order exposure (RQ1), tariff incidence (RQ3), redirection
+(RQ2) and the policy shocks (RQ4), because the policy shocks are judged against the redirection results.
+
+\paragraph{The strategy in brief.} The empirical work has three steps. We first find every case in which
+a buyer stopped buying a Canadian or Australian product for reasons specific to that seller, and measure
+how much of the lost tonnage was sold elsewhere within two years. These ordinary cases show what usually
+happens. We then ask which features of the product, the buyer and the exporter predict success, using a
+classifier to rank cases and a regression to read the direction and size of each feature's effect.
+Finally, we compare the three policy shocks with that benchmark and, for China's restrictions on
+Australia, estimate their effect directly by comparing the targeted products with other products
+Australia sold to China. The tariff analysis is separate: it asks whether the prices Canadian, Chinese and
+Australian exporters received from US buyers fell when tariffs rose.}
 
 \subsection{Exposure}
 \label{subsec:m_exposure}
@@ -536,9 +622,21 @@ the index is their mean:
 V_{rk} = \tfrac{1}{4}\left[\pi(D_{rk}) + \pi(R_{rk}) + \pi(-O_{rk}) + \pi(\Delta_k)\right].
 \label{eq:vindex}
 \end{equation}
-Equal weights are an assumption. Section~\ref{subsec:res_robust} reports what changes when
-any one component is dropped, when the weights come from the first principal component, and when the
-geometric mean replaces the arithmetic one. We call the 20\% of a reporter's products with the highest
+\rB{Each component answers one of the book's questions and maps to the framework above. Dependence $D$ is
+the share $s$ of the largest buyer: the larger it is, the more must be re-sold if that buyer stops
+buying. Replaceability $R$ describes the buyer's side. A buyer that takes little of its imports of the
+product from the reporter can switch suppliers cheaply, so a threat to stop buying is credible
+\citep{Hirschman1945}. The room outside $O$ is the size of the rest of the world's market relative to the
+reporter's sales, which governs $\varepsilon$, and differentiation $\Delta$ governs both $\varepsilon$ and
+$F$. We use percentile ranks rather than standardised values because the components are skewed and
+measured in different units. Equal weights reflect the absence of an agreed way to weight the four
+questions, which is the usual default for composite indicators \citep{OECD2008}, and equal-weighted
+indices often predict as well as fitted ones out of sample \citep{Dawes1979}. The components are close to
+uncorrelated in 2017--19 (rank correlations between $-0.54$ and $0.10$), so none duplicates another. We test
+the choice in two ways (Section~\ref{subsec:res_robust}). We vary the construction, dropping any one
+component, taking the weights from the first principal component and replacing the arithmetic mean by the
+geometric one. And we check whether the 2017--19 index predicts which lost markets were not replaced by
+2022--24.} We call the 20\% of a reporter's products with the highest
 index \emph{high-risk} and report the export value they carry, computed for 2017--19 and for 2022--24.
 
 \paragraph{Exposure types.} We cluster products with at least US\$1 million of exports in 2022--24 by
@@ -581,6 +679,19 @@ report whether the 95\% confidence interval includes zero rather than quoting th
 share, since several are too imprecise to support a share. Equation~\eqref{eq:passthrough} is
 estimated for March 2018 to December 2019 and for March 2025 to July 2026, and again with the change in
 log quantity as the outcome.
+
+\rB{Unit values are an imperfect measure of price. Within a ten-digit line they can move because the mix
+of products or their quality changes \citep{Schott2004}, because a few large or erratic lines dominate, or
+because the exchange rate moves \citep{BursteinGopinath2014}. The twelve-month change removes each line's
+level, and chapter-by-month effects absorb any shock common to a chapter in a month. They also absorb the
+exchange rate, which is the same for every line from one origin in a month. We check the remaining
+concerns with seven variations (Table~\ref{tab:passthroughrobust}): four-digit heading by month effects;
+ten-digit line effects, which remove trends in quality or mix within a line; tighter trimming; continuing
+lines only; no weights; dropping energy and precious metals, whose world prices are volatile; and pooling
+the three origins, so that the exchange rate varies within a month and can enter as a control. A placebo
+regresses the price change in the months before each tariff wave on the tariff change each line later
+received. A non-zero coefficient would mean that the lines selected for tariffs were already on a
+different price path.}
 
 A twelve-month change cannot distinguish a fall in imports from stockpiling ahead of a tariff. For the
 2025 tariffs we therefore also estimate an event study on monthly levels. A line--origin pair is
@@ -672,12 +783,41 @@ overstate performance \citep{Roberts2017}; we report them for comparison. The ar
 curve (AUC) summarises ranking ability; its 95\% interval comes from 300 bootstrap draws of HS4 families.
 All random seeds are fixed.
 
+\rB{We use gradient-boosted trees because of the data. The features mix shares, counts, logs and
+categories, and trees need no scaling. Several features are missing for many episodes, since production
+data exist only for farm goods, and trees handle missing values without imputation. The framework
+predicts interactions, such as a large buyer share mattering more for a differentiated good, which trees
+capture. And SHAP values for tree models are exact \citep{Lundberg2020}. To check that the choice does not drive the results, we fit eight alternatives on the
+same grouped folds: L2- and L1-penalised logistic regression, a support vector machine with a radial
+kernel, a neural network with one hidden layer, a random forest, histogram gradient boosting, XGBoost, and
+LightGBM with class weights. Besides the AUC we report the area under the precision--recall curve, whose
+no-skill value is the base rate of 23\%, the Brier score and the log loss. At a threshold we report
+precision, recall, F1 and the Matthews correlation coefficient. The main threshold is the training fold's
+base rate; we also report 0.5 and the F1-maximising threshold chosen by cross-validation inside each
+training fold, so no test data are used to choose it. Differences in AUC from LightGBM are tested by
+resampling HS4 families, and a grid of 27 LightGBM settings checks whether the chosen hyperparameters
+flatter the result.}
+
 We explain the fitted classifier with SHAP values \citep{LundbergLee2017}, which decompose each
 prediction, in log-odds, into additive contributions from the features. The mean absolute SHAP value
 ranks features, and the rank correlation between a feature and its SHAP value gives the direction of
 its effect. Because SHAP values describe the model rather than the data, we also estimate a linear
 probability model of success on all standardised features with year and HS-section fixed effects and
 standard errors clustered by HS4, and read signs and significance from it.
+
+\rB{\paragraph{Controls and fixed effects.} The features are measured before the loss, but other things
+change while it happens. We add the change from the pre-loss to the post-loss window in six variables: the
+bilateral exchange rate between the reporter and the lost buyer, in nominal and in real terms
+\citep{WDI2026}; the reporter's currency against the US dollar; the world price of the product, measured
+by the unit value of flows not exported by the reporter; the lost buyer's imports of the product from all
+suppliers; and, as a proxy for shipping costs, the log distance to the buyer times the change in the log
+Brent oil price. We then add fixed effects for reporter by year, which absorb the reporter's exchange rate
+against every currency and its business cycle; for buyer by year, which absorb the buyer's exchange rate,
+its demand and its political relations with all partners; and for two-digit chapter by year, which absorb
+world price and demand cycles for each type of product. With reporter-by-year and buyer-by-year effects
+the bilateral exchange rate is absorbed completely. Finally, \citet{Oster2019}'s $\delta$ measures how
+important unobserved variables would have to be, relative to everything in the model, to drive a
+coefficient to zero; we set $R^2_{\max} = 1.3R^2$ as she recommends.}
 
 \subsection{Policy Shocks}
 \label{subsec:m_cases}
@@ -718,6 +858,25 @@ Because the Australian targets include farm products whose harvests swung, the d
 only the non-farm targets (coal, logs, sawn timber, lobster and copper ores) and with farm lines
 removed from the controls. The estimation uses \texttt{pyfixest} \citep{PyFixest}.
 
+\rB{\paragraph{Pre-trends and simultaneous shocks.} We test the identifying assumption in three ways. A
+Wald test asks whether all pre-period coefficients are jointly zero. A weighted regression of the
+pre-period coefficients on time measures any linear pre-trend, which we extrapolate and subtract from the
+post-period effects \citep{RambachanRoth2023}. Third, China's restrictions began in 2020, when COVID-19 also
+disrupted Chinese demand, so a triple difference adds every other country's exports to China of the same
+HS6 lines. For exporter $e$, line $k$ and year $t$, with $A_e$ indicating Australia,
+\begin{equation}
+\mathrm{E}\left[q_{ekt}\right] = \exp\Big(\alpha_{ek} + \mu_{kt} + \sum_{y \neq 2019}
+\left(\theta_y A_e + \beta_y A_e \text{T}_k\right) \mathbb{1}[t = y]\Big).
+\label{eq:ddd}
+\end{equation}
+The line-by-year effects $\mu_{kt}$ absorb any shock to China's demand for a product, including the
+pandemic, its own harvests and world prices, and the terms $\theta_y$ absorb anything that hit all
+Australian lines. $\beta_y$ then compares targeted with untargeted Australian lines, each relative to
+other suppliers of the same line \citep{OldenMoen2022}. We keep supplier--line pairs with at least
+US\$100 thousand a year of exports to China in 2016--19. Because only 17 lines are treated, we also
+re-estimate after dropping each product group in turn, after restricting the controls to homogeneous
+(Rauch w or r) lines, and over different base and post windows.}
+
 \paragraph{Placebo and randomisation inference.} For China's restrictions on Australia, the same
 before--after comparison is applied to the targeted lines in three windows before any restriction
 (2014--15 to 2016--17, 2015--16 to 2017--18, and 2016--17 to 2018--19). In addition, 2{,}000 sets of
@@ -737,9 +896,16 @@ the minimum share of the reporter's exports taken by the buyer (5, 10 or 20\%) a
 its own earlier imports the buyer kept buying (60, 70 or 80\%) are varied jointly, giving 27
 definitions.
 
-All computation is in Python. The analysis is organised in four notebooks: data acquisition, the US
-import analysis, exposure and lost markets, and the adjustments, causal checks and robustness of this
-section. Every table in this paper is generated from their outputs by a script in the replication
+\rB{Three further variations concern the definition of success and the windows. The success threshold on
+$y^{*}$ is moved from 0.5 to 0.25, 1/3, 2/3, 0.75 and 1, for the ordinary episodes and for the policy
+shocks, with the classifier refitted at each threshold. Episodes are re-detected with one, two or three
+years before and after the loss, on the common loss years 2015--2022. And the difference-in-differences
+is re-estimated with treatment starting in 2020 or 2021, post-periods of one to three years and base
+periods from 2016--17 to 2019 alone.}
+
+All computation is in Python. The analysis is organised in \rB{five} notebooks: data acquisition, the US
+import analysis, exposure and lost markets, the adjustments, causal checks and robustness of this
+section\rB{, and the additional checks made in revision}. Every table in this paper is generated from their outputs by a script in the replication
 repository.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -861,11 +1027,32 @@ the confidence interval includes zero, so the pre-tariff price did not fall meas
 the tariff, as \citet{AmitiReddingWeinstein2019}, \citet{Fajgelbaum2020} and \citet{Cavallo2021} found
 for 2018--19 and \citet{CavalloLlamasVazquez2025} for 2025. Canadian goods are the exception. In both
 episodes the coefficient is negative and its interval excludes zero: $-0.24$ in 2018--19 (95\% interval
-$-0.45$ to $-0.03$) and $-0.28$ in 2025--26 ($-0.51$ to $-0.04$). Canadian exporters cut their
-pre-tariff prices by about a quarter of the tariff, and US buyers paid about three quarters. The
-Australian estimates are too imprecise to say more than that full pass-through cannot be rejected.
+$-0.45$ to $-0.03$) and $-0.28$ in 2025--26 ($-0.51$ to $-0.04$). \rB{Taken at face value,} Canadian
+exporters cut their pre-tariff prices by about a quarter of the tariff, and US buyers paid about three
+quarters. \rB{The checks below support this for 2025--26 but not for 2018--19.} The Australian estimates
+are too imprecise to say more than that full pass-through cannot be rejected.
 
 \input{tables/tab_passthrough}
+
+\rB{\paragraph{The Canadian estimate for 2025--26 holds; the one for 2018--19 does not.}
+Table~\ref{tab:passthroughrobust} varies the specification. For 2025--26 the Canadian coefficient is
+negative in all eight specifications and significant at 5\% in six. With weights it ranges from $-0.17$,
+with heading-by-month effects, to $-0.42$, with tighter trimming. Line fixed effects, which remove trends in
+quality or product mix within a line, leave it at $-0.25$, and pooling the origins with the exchange rate as
+a control also gives $-0.25$. The Canadian dollar barely moved against the US dollar over the period (an
+average twelve-month change of 0.04\%), so a depreciation cannot explain the lower US-dollar prices. In the
+placebo, lines that would receive tariffs in 2025 show no relative price change in the 13 months before
+($-0.01$,
+s.e.\ 0.12). Without weights the coefficient is $-0.04$ and not significant, so the absorption is
+concentrated in the large product lines that carry most of the trade. For 2018--19 the baseline coefficient
+is similar ($-0.24$), but the placebo fails. Lines that would be tariffed in 2018 already had rising prices
+relative to other lines in the months before ($+0.86$, $p = 0.03$), and heading-by-month effects remove the
+estimate ($+0.04$). We therefore rest the Canadian result on 2025--26. For Chinese goods, full pass-through
+to US buyers cannot be rejected in seven of eight specifications for 2018--19 and six of eight for
+2025--26. The exceptions, the unweighted estimates in both waves and heading-by-month effects in 2025--26, put the
+Chinese exporters' share at 12 to 30\%.}
+
+\input{tables/tab_passthrough_robust}
 
 \paragraph{The price indexes agree.} Since December 2024 the BLS index of prices of
 manufactured imports from Canada, measured before duty, has risen 10.4\% to August 2026, and the index
@@ -945,6 +1132,18 @@ leakage that grouping removes. A regressor for the continuous outcome has a rank
 0.07 with it out of fold. The model can therefore rank which lost markets are likely to be hard to
 replace, but it cannot forecast how much of the lost volume will be re-sold.
 
+\rB{\paragraph{The choice of learner makes little difference.} On the grouped folds the AUC ranges from
+0.637 for the support vector machine to 0.695 for the lasso logistic regression; the random forest
+reaches 0.690 and LightGBM 0.668 (Table~\ref{tab:mlcompare} and Figure~\ref{fig:rocpr} in
+Appendix~\ref{app:revision}). Paired bootstrap tests find the lasso and the random forest better than
+LightGBM by 0.027 and 0.022, and no other learner better. The area under the precision--recall curve is
+between 0.32 and 0.35 for every learner, against 0.23 for no skill. At the base-rate threshold LightGBM
+flags 38\% of episodes as likely successes; 32\% of those are successes, and they include 53\% of all
+successes (F1 0.40, Matthews correlation 0.16). Across 27 LightGBM settings the AUC lies between 0.645 and
+0.689, and the setting used here ranks fifteenth, so the result does not come from tuning. We keep
+LightGBM for its exact SHAP decomposition, and read its modest accuracy as a property of the problem
+rather than of the learner.}
+
 \paragraph{The larger the lost buyer, the harder it is to replace.} The dominant feature in the SHAP
 ranking is the lost buyer's share of the reporter's exports (Figure~\ref{fig:shap}), and higher values
 lower the chance of success. In the linear probability model a one-standard-deviation larger share
@@ -955,7 +1154,32 @@ Differentiation lowers it by 2.4 points, significant at 10\%. Once these are con
 reporter, the number of other buyers, distance, a common language and a trade agreement with the lost
 buyer are not significant. A lost buyer is hard to replace when it took a large share of the exporter's sales, and
 easier to replace when the exporter's sales elsewhere were already growing. A buyer who was paying a
-premium leaves the exporter room to cut its price to find another.
+premium leaves the exporter room to cut its price to find another. \rB{These are the first and third
+predictions of the framework in Section~\ref{subsec:framework}.}
+
+\rB{\paragraph{Changes during the episode do not explain the buyer-share effect.}
+Table~\ref{tab:controls} adds the exchange-rate, price, demand and shipping controls and then the fixed
+effects. With the controls the buyer-share coefficient stays at $-8.1$ points; with reporter-by-year,
+buyer-by-year and chapter-by-year effects it is $-7.1$ (s.e.\ 1.7). Oster's $\delta$ is 5.3, so unobserved
+variables would have to matter five times as much as everything in the model, fixed effects included, to
+remove the effect; with $\delta = 1$ the coefficient would still be $-5.8$. Of the controls only the world
+price matters. A one-standard-deviation rise in the product's world price during the episode raises the
+chance of success by 6.9 to 8.9 points, because buyers are easier to find when prices rise. Exchange
+rates, the lost buyer's own demand and the shipping proxy are not significant.
+
+The differentiation coefficient falls from $-2.4$ to $-1.5$ points and loses significance once
+chapter-by-year effects are added (Oster's $\delta$ is 1.9). Exchange-traded and differentiated goods sit
+mostly in different chapters, so within a chapter the data cannot separate differentiation from other
+traits of the product. The raw gap between exchange-traded and differentiated goods stands, but we do not
+claim that differentiation has an effect separate from the type of product.
+
+On the continuous outcome $y^{*}$ the buyer-share coefficient changes sign, to $+0.08$. The sign change is
+mechanical. When the lost buyer took a small share, ordinary swings in sales elsewhere are large relative to the
+loss, so in the lowest quarter of buyer shares 47\% of episodes sit at the lower bound of $y^{*}$ and 22\%
+at the upper bound, against 4\% and 2\% in the highest quarter. The mean of $y^{*}$ averages over these
+bounds, which is why success is the main outcome.}
+
+\input{tables/tab_controls}
 
 \begin{figure}[H]
 \centering
@@ -987,11 +1211,43 @@ controls by 17\% in 2021 and 16\% in 2022, both significant at 1\%, and none of 
 coefficients is significant at 5\%. Restricting the treated set to the non-farm targets, so that no
 harvest enters the comparison, gives $-96$\% to China and $+14$\% elsewhere. The median targeted line's
 gain elsewhere, $+6$\%, is not unusual against the random sets ($p = 0.25$), because the gain was
-concentrated in the bulk products that carry most of the tonnage. One caveat
-applies to the pre-period on China's side. In 2012--14 the targeted lines' sales to China were 27--45
-log points higher relative to controls than in 2019, so they were already declining in relative terms
-before 2020. That trend is small against a fall of 280--350 log points and does not affect the sign or
-the order of magnitude of the result.
+concentrated in the bulk products that carry most of the tonnage.
+
+\rB{\paragraph{Pre-trends and the pandemic do not explain the result.}} The pre-period needs care. In
+2012--14 the targeted lines' sales to China were 27--45 log points higher relative to controls than in
+2019, so they were already declining in relative terms before 2020. \rB{A joint test rejects that all
+pre-period coefficients are zero for both outcomes (Table~\ref{tab:identification}). For the rest of the
+world no single pre-period coefficient is significant at 5\%, and the rejection reflects the strong
+correlation among coefficients that share a reference year. Three checks show that neither the
+pre-trends nor the pandemic drive the result. Subtracting the extrapolated linear pre-trend leaves the
+fall in tonnes to China at 95\% and raises the gain elsewhere from 17\% to 28\%, because the targeted lines
+were losing ground elsewhere before 2020. The triple difference of Equation~\eqref{eq:ddd}, which also
+compares the targeted lines with other countries' sales of the same products to China, gives a fall of
+97\% in 2021--22 (Figure~\ref{fig:triple}). In 2020 the targeted Australian lines moved with other
+suppliers' sales of the same products ($-6$\%, not significant), and the gap opened in 2021. Dropping any
+one product group, or restricting the controls to homogeneous goods, leaves the fall at 95 to 98\%. The
+gain elsewhere is 17 to 19\% in every leave-one-out run but one. Without coal, whose tonnage dominates the
+estimate and whose gain elsewhere was proportionally small, it is 181\%.}
+
+\rB{\paragraph{Alternative treatment windows.} Across six other base and post
+windows the fall in tonnes to China is 94 to 96\% when the post-period is 2021 or 2021--22. It is 70\%
+when the post-period starts in 2020, before most restrictions took effect, and 78\% when it runs to 2023,
+after barley and coal reopened. The gain elsewhere is 9 to 19\% and significant in every window except the
+earliest base, 2016--17 ($+5$\%).}
+
+\input{tables/tab_identification}
+
+\begin{figure}[H]
+\revcolorB
+\centering
+\includegraphics[width=0.8\textwidth]{figures/fig_triple_difference.png}
+\caption{China's 2020 restrictions on Australia: tonnes to China of the 17 targeted lines. Orange: PPML
+event study against other China-exposed Australian lines (Equation~\eqref{eq:did}). Blue: triple
+difference that also compares each line with other countries' exports of the same line to China
+(Equation~\eqref{eq:ddd}). Reference 2019, 95\% intervals clustered by line. Source: authors' calculations
+from BACI.}
+\label{fig:triple}
+\end{figure}
 
 \begin{figure}[H]
 \centering
@@ -1041,7 +1297,12 @@ BACI and FAOSTAT.}
 volume was in lines that re-sold at least half, where the classifier predicts 31\% for ordinary lost
 markets with the same features, an excess of 64 percentage points (95\% interval 10 to 78;
 Table~\ref{tab:excess}). Per line, the excess is smaller, 38\% against 22\%, because the successes are
-few lines carrying most of the tonnes.
+few lines carrying most of the tonnes. \rB{The comparison does not depend on the threshold or the windows
+(Table~\ref{tab:thresholds} in Appendix~\ref{app:revision}). For success thresholds from 0.25 to 0.75 the
+share of lost tonnes in successful lines stays at 95\%, against 31 to 51\% predicted by a classifier
+refitted at each threshold, an excess of 44 to 64 points. Only at a threshold of 1, full replacement, does
+the share fall, because coal re-sold 74\% rather than all of its lost volume. Across six base and post
+windows the share is 94 to 95\%.}
 
 \input{tables/tab_excess}
 
@@ -1098,7 +1359,9 @@ United States fell by 663 thousand tonnes a year and steel products by 226 thous
 elsewhere (Table~\ref{tab:cases}). Aluminium re-sold 12\%. The classifier predicts that ordinary lost
 markets with these features re-sell at least half only 2\% of the time, and the outcome, 1\%, matches
 (Table~\ref{tab:excess}). The difference-in-differences estimates for this case are weak and we do not
-rely on them. Sales of targeted lines to the United States fell by 13--25\% relative to controls in
+rely on them. \rB{A joint test rejects that the pre-period coefficients are zero for both outcomes
+($p \leq 0.007$), and across five base and post windows the pooled effect on tonnes to the United States
+ranges from $-7$\% to $+11$\%, never significant at 5\%.} Sales of targeted lines to the United States fell by 13--25\% relative to controls in
 2019--20, but a significant fall of 18\% already appears in 2016, before the tariffs, and the estimates
 for the rest of the world swing between $-42$\% and $+308$\% because Canada sells little steel outside the
 United States (Table~\ref{tab:did}).
@@ -1135,6 +1398,15 @@ ordering does not.
 
 \input{tables/tab_sensitivity}
 
+\rB{\paragraph{Thresholds, baselines and horizons.} Moving the success threshold from 0.25 to 1 lowers the
+success rate from 27\% to 18\%, but exchange-traded goods stay ahead of differentiated goods by 8 to 16
+points, and the buyer-share coefficient stays between $-7.2$ and $-8.9$ points, significant at 1\% at every
+threshold (Table~\ref{tab:thresholds} in Appendix~\ref{app:revision}). Re-detecting the episodes with one
+to three years before and after the loss gives between 1{,}551 and 2{,}207 episodes and success rates of
+20\% to 28\%. In all nine definitions exchange-traded goods succeed more often than differentiated goods,
+and the buyer-share coefficient lies between $-8.0$ and $-11.3$ points ($p < 0.01$). The success rate rises
+with the length of the window after the loss, since more time allows more buyers to be found.}
+
 \paragraph{The vulnerability index.} The ranking is moderately stable and the dollar total is not
 (Table~\ref{tab:indexrobust}). Across the six alternative indices, the rank correlation with the
 baseline is 0.69 to 0.87 for Canada and 0.77 to 0.86 for Australia, and the top-20\% sets overlap by 25
@@ -1149,9 +1421,30 @@ dominant buyer, not a dollar total, as the paper's exposure result.
 
 \input{tables/tab_index_robust}
 
+\rB{\paragraph{The index predicts which lost markets stay lost, modestly.} The 2017--19 index was built
+before the shocks, so it can be checked against what happened next. Of the 1{,}112 products whose volume
+to their 2017--19 largest buyer fell by at least half by 2022--24, 89\% of those in the most vulnerable
+fifth failed to re-sell half of the loss elsewhere, against 73\% in the least vulnerable fifth
+(Table~\ref{tab:indexvalidity} in Appendix~\ref{app:revision}). The index ranks failures above successes
+with an AUC of 0.59 (95\% interval 0.54 to 0.63). Weights fitted by a cross-validated logit do slightly
+better, 0.61, and put most of the weight on dependence and differentiation. Replaceability on its own has
+no power for this outcome (0.47). It measures how easily the buyer can switch suppliers. That bears on
+whether a buyer stops buying, more than on whether the exporter can then sell elsewhere. We therefore use the index to rank products, not to predict which will fail.}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Discussion}
 \label{sec:discussion}
+
+\rA{The results divide by whether a product trades on an organised exchange or is differentiated. An
+exchange-traded good such as coal or barley has a standard grade and a world price, so any buyer will take
+it, and a seller who loses one customer can sell to another at the going price. A differentiated good such
+as a wine or a car part is sold through relationships with particular buyers that take years to build.
+Ordinary lost markets,
+China's restrictions on Australia and Canada's partial redirection in 2025 all divide along this line.}
+\rB{The distinction describes types of product. Within a two-digit chapter and year, differentiation adds
+little to the other predictors (Table~\ref{tab:controls}), because exchange-traded and differentiated goods
+sit mostly in different chapters. What the data show is that bulk goods find other buyers and
+manufactures and branded goods do not; they do not isolate differentiation as a separate cause.}
 
 \subsection{Coercion Reshuffles Commodity Trade}
 \label{subsec:disc_reshuffle}
@@ -1203,12 +1496,14 @@ Diversification of this kind has to be in place before a trade war starts.
 Tariff incidence follows the same asymmetry. Chinese exporters, who sell to many
 markets, did not cut their prices to the United States in either episode, and US buyers paid the tariffs,
 as the literature has found \citep{AmitiReddingWeinstein2019,AmitiReddingWeinstein2020,Fajgelbaum2020,Cavallo2021,CavalloLlamasVazquez2025}.
-Canadian exporters cut theirs by about a quarter of the tariff in both 2018--19 and 2025--26. An
-exporter with a good alternative can hold its price and let volume fall; one without an alternative
-cuts its price to keep the sale. The Canadian discount is what Canadian exporters pay for lacking other buyers, and
-it mirrors in prices what the redirection results show in quantities. \citet[ch.~11]{KeynesBown2026}
-report that Japanese, European and Korean steel exporters absorbed about half of the 2018 tariff; a
-quarter for Canada across all goods is of the same kind.
+\rB{In 2025--26 Canadian exporters cut theirs by between a sixth and two fifths of the tariff, depending
+on the specification, and the cut is concentrated in the largest product lines; the 2018--19 estimate is
+similar but fails a placebo test.} An exporter with a good alternative can hold its price and let volume
+fall; one without an alternative cuts its price to keep the sale\rB{, as the framework of
+Section~\ref{subsec:framework} predicts}. The Canadian discount is what Canadian exporters pay for lacking
+other buyers, and it mirrors in prices what the redirection results show in quantities.
+\citet[ch.~11]{KeynesBown2026} report that Japanese, European and Korean steel exporters absorbed about
+half of the 2018 tariff; \rB{Canada's share} is of the same kind.
 
 This asymmetry bears on what a target should do. \citet{Hirschman1945} observed that a trading
 relationship gives power to the side whose partner would find it harder to do without it, and
@@ -1220,8 +1515,52 @@ imports of the product (50\%, weighted by export value). In iron ore, which Chin
 position against the United States is weaker than its bilateral surplus suggests, because the US is the
 only large buyer for most of what Canada makes.
 
+\rAB{\subsection{What Policymakers Can Do}
+\label{subsec:disc_policy}
+
+\textit{Track the share of each product sold to one buyer.} Among ordinary lost markets, when the lost
+buyer had taken 10 to 25\% of a product's exports, the exporter re-sold at least half of the loss in 34\% of
+cases; when it had taken more than 75\%, in 7\%. A government that tracks this share for each export line,
+and the index built on it, knows before a dispute which industries it would hit hardest. For Canada that
+list is dominated by vehicles, parts and other manufactures sold to the United States; for Australia, by
+bulk goods whose largest buyer is China or India.
+
+\textit{Spend on diversification where it changes outcomes.} Exchange-traded commodities found new buyers
+without help, and support for them mostly transfers money. For differentiated goods sold mainly to one
+buyer, the constraint is the time it takes to win other markets: sanitary and phytosanitary approvals,
+distributors and recognition by buyers. These have to exist before a dispute starts. Australian wine
+re-sold none of what China stopped buying.
+
+\textit{Build the routes in advance.} Canadian crude oil reached Asian buyers in 2025 because the Trans
+Mountain expansion had opened in 2024. Pipelines, port capacity and rail links to other markets take years
+to build, and their value as insurance against coercion belongs in the decision to build them.
+
+\textit{Expect exporters to pay part of a tariff.} Exporters without alternatives absorb part of a tariff
+imposed by their main buyer, as Canadian exporters did in 2025--26. Temporary support, such as export credit
+for firms entering new markets, is better aimed at differentiated goods with a dominant buyer than spread
+across all exports.
+
+\textit{Treat import dependence differently.} The largest chokepoint imports are computer storage units,
+toys, games and lighting, whose uses are rarely essential, while the critical minerals for which dependence
+would matter are a small share of imports and are mostly not supplied by China. Our results give no case for stockpiling the former or subsidising
+their domestic production.}
+
 \subsection{Limitations}
 \label{subsec:disc_limits}
+
+\rAB{Our results cover traded volumes and border prices; we do not estimate the welfare cost of
+coercion. A product that found other buyers may have done so at a lower price, over longer routes or with different
+firms doing the exporting, and consumers and firms in the coercing country bore costs we do not measure.
+The redirection ratio measures how trade adjusted; a welfare account would also need prices, costs and
+domestic production.}
+
+\rB{The analysis is at the level of six-digit products. A product whose exports held up may hide firms
+that exited and others that expanded, and the classifier cannot see firm traits, such as size or export
+experience, that matter for entering new markets \citep{Albornoz2012,Morales2019}. Without firm-level
+customs records we cannot say whether the firms that lost a buyer were the ones that found new ones. The
+drivers we report are associations measured before the loss. They survive the controls and fixed effects
+we can add, but they are not causal effects of buyer concentration. The pass-through estimates rest on
+unit values, and line fixed effects remove trends in quality only within a ten-digit line.}
 
 The annual volume analysis ends in 2024, so the 2025--26
 evidence rests on one year of unreconciled monthly declarations, measured in values and weights rather
@@ -1233,8 +1572,10 @@ production series in our data, and for them a supply disruption would be misread
 redirect. The informal Chinese measures of 2020 have approximate dates, so the treatment years are known
 but the months are not. The classifier's predictive power is modest, and the excess-success comparison
 depends on it; a model that ranked better might predict higher success for the bulk commodities and so
-shrink the excess. Finally, the Section~232 difference-in-differences estimates fail a pre-trend check,
-and we report the 2018 metals case descriptively for that reason.
+shrink the excess. \rB{The vulnerability index predicts which lost markets stay lost only modestly
+(AUC 0.59).} Finally, the Section~232 difference-in-differences estimates fail a pre-trend check,
+and we report the 2018 metals case descriptively for that reason. \rB{The Australian estimates fail the
+joint test too, but they hold up when the pre-trend is extrapolated and in the triple difference.}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Future Scope}
@@ -1279,6 +1620,8 @@ dispute predicts the next one, which is the premise of the book's defensive stra
 that the damage is often smaller than feared because trade finds other routes. Canada and Australia's
 experience from 2018 to 2026 supports both claims, but only for some goods. Commodities found other
 buyers and differentiated goods did not, and the smaller the lost buyer, the easier it was to replace.
+\rA{A commodity sold at a world price can go to any buyer who wants the grade, while a differentiated good
+has to win each new buyer, one relationship at a time.}
 
 China's restrictions on Australia show the first half of that result. China cut its purchases of the
 targeted goods by 96\% relative to other goods it bought from Australia, and Australia sold 17\% more of
@@ -1292,15 +1635,17 @@ most of them manufactures in which Canada is a small supplier to a market that h
 States taxed Canadian steel in 2018, Canada sold none of it elsewhere. When it taxed Canadian goods more
 broadly in 2025, Canada redirected between 38 and 57\% of its lost sales. Exchange-traded
 metals led, along with crude oil that could reach Asia because a pipeline had opened the year before.
-Canadian exporters also cut their pre-tariff prices by about a quarter of the tariff in both
-episodes, while Chinese exporters did not cut theirs.
+\rB{In 2025--26} Canadian exporters also cut their pre-tariff prices by about a quarter of the tariff
+\rB{in the baseline estimate, mostly in their largest product lines}, while Chinese exporters \rB{mostly}
+did not cut theirs.
 
 For a country preparing for coercion, the product composition of its exports says more about its
 exposure than the total value at stake. The same dollar value of exports is far more exposed in a differentiated
 good sold to one buyer than in a commodity sold on a world market. Our index ranks products
 consistently across constructions (rank correlations of 0.69 to 0.87 with the baseline), although the dollar
-total it assigns to the high-risk group varies widely. The classifier identifies lost markets that are
-likely to stay lost.
+total it assigns to the high-risk group varies widely. \rB{The 2017--19 index also predicts, with modest
+power, which lost markets were not replaced by 2022--24.} The classifier identifies lost markets that are
+likely to stay lost\rB{, and the other learners we tried do no better or only slightly better}.
 
 Support for exporters hit by coercion is most needed where redirection fails, in differentiated goods such as wine,
 and least needed for bulk commodities, which found buyers without it. The alternatives that allow a
@@ -1308,8 +1653,7 @@ country to walk away also take years to build. Canada's crude oil could be redir
 Mountain expansion was already carrying it. Canadian cars have no comparable route to other markets, and none can be built
 during a dispute.
 
-One reviewer reads the book as saying that a country wins a trade war by losing less than its opponent
-\citep{Boehm2026}. By that measure Australia did well. It lost far less than the A\$25 billion of targeted trade implied, because most of what China
+\rA{\citet{Boehm2026}, reviewing the book,} reads it as saying that a country wins a trade war by losing less than its opponent. By that measure Australia did well. It lost far less than the A\$25 billion of targeted trade implied, because most of what China
 stopped buying could be sold elsewhere. Canada's manufactures have no comparable exit, and until they do, US tariffs on
 them will be paid partly by Canadian exporters.
 
@@ -1338,7 +1682,8 @@ here, and the scripts that regenerate each table and figure. The analysis notebo
 output are available at \url{https://github.com/spattnaik1998/Trade_Wars}, archived at
 \url{https://doi.org/XX.XXXX/zenodo.XXXXXXXX}\footnote{AUTHORS: insert the Zenodo DOI minted for the
 deposit before submission.}. The API series were retrieved in September 2026, and US import records are
-frozen at July 2026.}
+frozen at July 2026. \rB{The analyses added in revision are in a fifth notebook, and the tables they
+feed are written by a second script in the same repository.}}
 
 \conflictsofinterest{The authors declare no conflicts of interest.}
 
@@ -1353,13 +1698,43 @@ DiD & Difference-in-differences\\
 FAO & Food and Agriculture Organization of the United Nations\\
 HS & Harmonized System\\
 LPM & Linear probability model\\
+\rB{MCC} & \rB{Matthews correlation coefficient}\\
 PPML & Poisson pseudo-maximum likelihood\\
+\rB{PR-AUC} & \rB{Area under the precision--recall curve}\\
 RI & Randomisation inference\\
 SHAP & Shapley additive explanations\\
 SITC & Standard International Trade Classification\\
 USMCA & United States--Mexico--Canada Agreement
 \end{tabular}
 }
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\appendixtitles{yes}
+\appendixstart
+\appendix
+\section{Additional Checks Made in Revision}
+\label{app:revision}
+
+\rB{This appendix reports the checks behind Sections~\ref{subsec:res_redirection}, \ref{subsec:res_cases}
+and \ref{subsec:res_robust} that were added in response to the reviewers: the comparison of classifiers
+(Table~\ref{tab:mlcompare}, Figure~\ref{fig:rocpr}), the success thresholds and windows
+(Table~\ref{tab:thresholds}) and the predictive validity of the vulnerability index
+(Table~\ref{tab:indexvalidity}).}
+
+\input{tables/tab_ml_compare}
+
+\begin{figure}[H]
+\revcolorB
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig_roc_pr.png}
+\caption{ROC (left) and precision--recall (right) curves of the nine learners, out of fold on five folds
+grouped by HS4. The thick grey line is LightGBM. Dotted lines: no skill. Source: authors' calculations.}
+\label{fig:rocpr}
+\end{figure}
+
+\input{tables/tab_thresholds}
+
+\input{tables/tab_indexvalidity}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{adjustwidth}{-\extralength}{0cm}

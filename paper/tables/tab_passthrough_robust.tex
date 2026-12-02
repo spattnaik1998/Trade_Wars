@@ -1,0 +1,35 @@
+\begin{table}[H]
+\revcolorB
+\caption{Robustness of tariff pass-through. Coefficient $\beta$ of Equation~\eqref{eq:passthrough}: the change in the pre-duty unit value for a change in $\log(1+\tau)$; $-\beta$ is the share of the tariff absorbed by the exporter. Unless stated, HS2$\times$month fixed effects, weights equal to import value a year earlier, standard errors clustered by HS6. The pooled specification uses all three origins with HS2$\times$month and origin$\times$HS2 effects and the twelve-month change in the bilateral exchange rate. The placebo regresses the price change in the 14 (2018) or 13 (2025) months before each wave on the tariff change the line later received. ***, **, * denote $p<0.01$, $0.05$, $0.10$. Source: authors' calculations from Census HS10 records.}
+\label{tab:passthroughrobust}
+\footnotesize
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Canada} & \multicolumn{2}{c}{China} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Specification & 2018--19 & 2025--26 & 2018--19 & 2025--26 \\
+\midrule
+Baseline (Table~\ref{tab:passthrough}) & $-$0.24** & $-$0.28** & $-$0.35 & +0.18 \\
+ & (0.11) & (0.12) & (0.29) & (0.41) \\
+HS4$\times$month fixed effects & +0.04 & $-$0.17 & $-$0.32 & $-$0.30** \\
+ & (0.40) & (0.17) & (0.23) & (0.15) \\
++ HS10 fixed effects & $-$0.22* & $-$0.25** & $-$0.17 & $-$0.02 \\
+ & (0.12) & (0.11) & (0.34) & (0.11) \\
+Trimmed ($|\Delta\log p|<1$, $|\Delta\log q|<2$) & $-$0.20* & $-$0.42*** & $-$0.19 & $-$0.31 \\
+ & (0.10) & (0.11) & (0.14) & (0.22) \\
+Continuing lines only & $-$0.26** & $-$0.30*** & $-$0.40 & +0.20 \\
+ & (0.11) & (0.12) & (0.29) & (0.43) \\
+Unweighted & $-$0.30** & $-$0.04 & $-$0.12** & $-$0.12*** \\
+ & (0.12) & (0.05) & (0.05) & (0.04) \\
+Without HS27 and HS71 & $-$0.22** & $-$0.28** & $-$0.35 & +0.18 \\
+ & (0.11) & (0.12) & (0.29) & (0.42) \\
+Origins pooled, exchange rate as control & $-$0.21** & $-$0.25** & $-$0.37 & +0.17 \\
+ & (0.09) & (0.12) & (0.28) & (0.21) \\
+\midrule
+Placebo: same lines, months before the wave & +0.86** & $-$0.01 & $-$0.59 & $-$0.09 \\
+ & (0.39) & (0.12) & (0.60) & (0.20) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

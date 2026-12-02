@@ -1,0 +1,44 @@
+\begin{table}[H]
+\revcolorB
+\caption{Drivers of redirection with exchange rates, prices, demand, shipping costs and fixed effects. Linear probability model of success ($y^{*} \geq 0.5$) on the 2{,}224 ordinary episodes; columns (1)--(4) in percentage points per standard deviation, column (5) in units of $y^{*}$. All columns include the 24 features of Section~\ref{subsec:m_ml}; a subset is shown. Controls are changes from the pre-loss to the post-loss window. A dash means the variable is absorbed by the fixed effects or not included. Standard errors clustered by HS4; singletons dropped. Oster (2019) bounds for column (4): $\delta = 5.3$ for the buyer's share and $1.9$ for differentiation ($R^2_{\max} = 1.3R^2$). ***, **, * denote $p<0.01$, $0.05$, $0.10$. Source: authors' calculations.}
+\label{tab:controls}
+\footnotesize
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & (1) & (2) & (3) & (4) & (5) \\
+\midrule
+Buyer's share of our exports & $-$8.1*** & $-$8.1*** & $-$7.6*** & $-$7.1*** & +0.079** \\
+ & (1.3) & (1.3) & (1.4) & (1.7) & (0.038) \\
+Differentiation (Rauch) & $-$2.4* & $-$2.3* & $-$2.2 & $-$1.5 & $-$0.048 \\
+ & (1.3) & (1.3) & (1.8) & (2.3) & (0.052) \\
+Price premium at lost buyer (log) & +4.2*** & +4.0*** & +3.5*** & +2.9** & $-$0.045 \\
+ & (1.0) & (1.0) & (1.1) & (1.2) & (0.031) \\
+Rest-of-world volume trend (pre) & +2.5*** & +2.7*** & +2.3** & +2.4* & +0.065** \\
+ & (0.9) & (1.0) & (1.0) & (1.2) & (0.031) \\
+Bilateral exchange rate, nominal ($\Delta$ log) & -- & $-$2.6 & +1.8 & -- & -- \\
+ &  & (2.2) & (3.7) &  &  \\
+Bilateral real exchange rate ($\Delta$ log) & -- & +1.1 & $-$1.0 & -- & -- \\
+ &  & (2.3) & (3.3) &  &  \\
+Reporter currency per US\$ ($\Delta$ log) & -- & +1.3 & -- & -- & -- \\
+ &  & (7.2) &  &  &  \\
+World price of the product ($\Delta$ log) & -- & +8.9*** & +8.6*** & +6.9*** & +0.245*** \\
+ &  & (1.0) & (1.0) & (1.2) & (0.031) \\
+Buyer's imports from all suppliers ($\Delta$ log) & -- & +0.4 & +0.2 & +1.7 & +0.030 \\
+ &  & (0.9) & (1.1) & (1.5) & (0.036) \\
+Distance $\times$ $\Delta$ log oil price & -- & $-$7.8 & +0.9 & $-$8.7 & $-$0.115 \\
+ &  & (5.3) & (7.2) & (14.4) & (0.317) \\
+\midrule
+Outcome & success & success & success & success & $y^{*}$ \\
+Year and HS-section effects & \checkmark & \checkmark & & & \\
+Reporter$\times$year effects & & & \checkmark & \checkmark & \checkmark \\
+Buyer effects & & & \checkmark & & \\
+Buyer$\times$year effects & & & & \checkmark & \checkmark \\
+HS2 effects & & & \checkmark & & \\
+HS2$\times$year effects & & & & \checkmark & \checkmark \\
+Observations & 2,196 & 2,196 & 2,164 & 1,804 & 1,804 \\
+$R^2$ & 0.121 & 0.163 & 0.237 & 0.514 & 0.513 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

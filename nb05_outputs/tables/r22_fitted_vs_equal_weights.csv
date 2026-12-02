@@ -1,0 +1,5 @@
+component,fitted_logit_weight,normalised,PCA_weight
+dep,1.3839,0.599,0.2062
+repl,-0.1376,-0.0596,0.3837
+thin,0.142,0.0615,0.3522
+diff,0.6469,0.28,0.0579

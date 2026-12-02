@@ -24,15 +24,24 @@ notebooks/                 analysis, run in order
   03_vulnerability_redirection_ml.ipynb exposure index, chokepoints, lost-market episodes, LightGBM + SHAP
   04_supply_adjusted_causal_robustness.ipynb  FAOSTAT supply adjustment, PPML difference-in-differences,
                                         randomisation inference, robustness
+  05_revision_robustness.ipynb          checks added in the first revision: nine classifiers, exchange-rate,
+                                        price and demand controls with fixed effects, Oster bounds, success
+                                        thresholds and windows, pre-trend tests, triple difference,
+                                        index validation, pass-through robustness
 Raw/                       small raw inputs (Rauch classification, uncertainty indexes, USGS mineral data)
 data/interim/baci/         BACI HS92 v202601 extracts, 2012-2024: flows involving Canada or Australia,
                            importer-level and product-level aggregates (built by notebook 01a)
 data/interim/gravity/      CEPII Gravity v202211 extracts
 nb01_outputs_part1/        API pulls from notebook 01 (large files excluded, see below)
-nb02_outputs/, nb02_iter2_outputs/, nb03_outputs/, nb04_outputs/
+nb02_outputs/, nb02_iter2_outputs/, nb03_outputs/, nb04_outputs/, nb05_outputs/
                            every table, figure and processed dataset produced by the notebooks
 paper/                     LaTeX source (MDPI template), references.bib, compiled PDF
+  main_revision_tracked.pdf      first revision, changes coloured by reviewer
+  main_revision_clean.pdf        first revision, clean
+  main_v1_submitted.tex          the manuscript as first submitted
+  response_to_reviewers/         one response PDF per reviewer
   tables/_regenerate_tables.py   writes every table in the paper from the notebook outputs
+  tables/_revision_tables.py     writes the tables added in revision from nb05_outputs/
   figures/_collect_figures.py    copies the paper's figures from the notebook outputs
 docs/PROJECT_PLAN.md       original research design
 ```
@@ -45,13 +54,17 @@ pip install -r requirements.txt
 cd notebooks
 jupyter nbconvert --to notebook --execute --inplace 03_vulnerability_redirection_ml.ipynb
 jupyter nbconvert --to notebook --execute --inplace 04_supply_adjusted_causal_robustness.ipynb
+jupyter nbconvert --to notebook --execute --inplace 05_revision_robustness.ipynb
 cd ../paper
 python tables/_regenerate_tables.py        # rewrites paper/tables/*.tex from the outputs
+python tables/_revision_tables.py          # rewrites the revision tables from nb05_outputs/
 python figures/_collect_figures.py         # refreshes paper/figures/
 latexmk -pdf main.tex                      # or upload paper/ to Overleaf
 ```
 
 Notebooks 03 and 04 and the paper run from the data in this repository alone (about 2 minutes each).
+Notebook 05 also runs from the repository, in 15 to 45 minutes, except its pass-through section, which needs
+the Census HS10 panel built by notebook 02 (excluded for size, see below) and is skipped without it.
 Notebooks find the repository automatically when run from `notebooks/`; set `TRADE_WARS_DIR` to point
 them elsewhere. Random seeds are fixed, so results match the paper.
 

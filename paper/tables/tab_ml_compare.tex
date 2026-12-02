@@ -1,0 +1,24 @@
+\begin{table}[H]
+\revcolorB
+\caption{Classifiers compared on the same five folds grouped by HS4 (2{,}224 ordinary episodes, base rate 23.2\%). Confidence intervals and the paired difference from LightGBM come from 300 bootstrap draws of HS4 families. Precision, recall, F1 and the Matthews correlation coefficient (MCC) classify an episode as a success when its predicted probability exceeds the training-fold base rate. For LightGBM at a threshold of 0.5 they are 0.39, 0.14, 0.21 and 0.12; at the F1-maximising threshold chosen by inner cross-validation (mean 0.09) 0.31, 0.84, 0.45 and 0.23. With random folds the ROC-AUC ranges from 0.665 to 0.719. The logistic models here one-hot encode the HS section, so the L2 benchmark differs slightly from Table~\ref{tab:ml}. ***, **, * denote $p<0.01$, $0.05$, $0.10$ for the paired difference. Source: authors' calculations.}
+\label{tab:mlcompare}
+\footnotesize
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lcrrrrrrr@{}}
+\toprule
+Model & ROC-AUC [95\% CI] & $\Delta$ vs LightGBM & PR-AUC & Brier & Precision & Recall & F1 & MCC \\
+\midrule
+No skill (base rate) & 0.470 [0.439; 0.500] & $-$0.198*** & 0.221 & 0.178 & 0.23 & 1.00 & 0.38 & 0.00 \\
+Logit, L2 & 0.678 [0.654; 0.702] & +0.010 & 0.329 & 0.171 & 0.33 & 0.71 & 0.45 & 0.24 \\
+Logit, L1 (lasso) & 0.695 [0.669; 0.719] & +0.027*** & 0.339 & 0.165 & 0.33 & 0.80 & 0.47 & 0.27 \\
+SVM, RBF kernel & 0.637 [0.607; 0.662] & $-$0.032** & 0.322 & 0.174 & 0.33 & 0.50 & 0.40 & 0.17 \\
+Neural network & 0.668 [0.642; 0.693] & $-$0.001 & 0.337 & 0.177 & 0.32 & 0.63 & 0.43 & 0.20 \\
+Random forest & 0.690 [0.667; 0.715] & +0.022*** & 0.351 & 0.164 & 0.33 & 0.77 & 0.46 & 0.25 \\
+Hist. gradient boosting & 0.661 [0.635; 0.689] & $-$0.007 & 0.330 & 0.185 & 0.32 & 0.51 & 0.40 & 0.16 \\
+XGBoost & 0.668 [0.645; 0.694] & +0.001 & 0.330 & 0.176 & 0.32 & 0.59 & 0.42 & 0.19 \\
+LightGBM (paper) & 0.667 [0.641; 0.694] & -- & 0.331 & 0.180 & 0.32 & 0.53 & 0.40 & 0.16 \\
+LightGBM, weighted & 0.661 [0.634; 0.688] & $-$0.006** & 0.323 & 0.201 & 0.31 & 0.75 & 0.44 & 0.21 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

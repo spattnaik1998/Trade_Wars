@@ -1,0 +1,8 @@
+result,value,detail
+ML: ROC-AUC range across 9 classifiers (grouped CV),0.64–0.70,"LightGBM 0.67, PR-AUC 0.33 vs base rate 0.23"
+ML: LightGBM F1 / precision / recall at the base-rate threshold,0.40 / 0.32 / 0.53,grouped CV
+Buyer-share effect: baseline → full controls & FE,-8.1 → -7.1 pp per s.d.,p = 0.000 → 0.000; Oster δ = 5.29
+Success rate across 9 baseline × horizon definitions,20%–28%,w > n in 9/9; buyer share < 0 in 9/9
+COVID check: triple-difference fall in targeted AUS tonnes to China,-97%,DiD -96%
+Vulnerability index (2017–19) predicts failure to re-sell by 2022–24,AUC 0.59,"fitted weights 0.61; n = 1,112"
+Pass-through: share absorbed by Canadian exporters across specs (Trump 2.0),4% to 42%,8 specifications

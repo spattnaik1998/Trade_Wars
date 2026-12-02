@@ -1,0 +1,10 @@
+reviewer_point,what_nb05_adds,outputs
+R1 (all points),"Writing only: implications, accessibility, Rauch framing, welfare caveat, abstract",—
+R2.1 theory & contribution,Writing only,—
+R2.2 vulnerability index,Rationale + predictive validity + fitted vs equal weights,r22_*.csv; NB04 s7_vulnerability_robustness.csv
+R2.3 DiD identification,"Pre-trend Wald tests, trend-adjusted effects, COVID triple difference, leave-one-out, homogeneous controls",r23_*.csv; figures/r23_triple_difference.png
+R2.4 machine learning,"Nine classifiers, ROC/PR-AUC, Brier, log loss, precision/recall/F1/MCC, bootstrap tests, LightGBM grid",r24_*.csv; figures/r24_roc_pr_curves.png
+R2.5 endogeneity & omitted variables,"Exchange rates, world prices, buyer demand, shipping proxy; rep×year, buyer×year, HS2×year FE; Oster bounds",r25_*.csv
+R2.6 robustness,"Thresholds (ordinary + coercion), baseline × horizon grid, AUS case windows, DiD treatment windows",r26_*.csv
+R2.7 pass-through,"Eight specifications + placebo, exchange-rate paths",r27_*.csv
+R2.8 policy & limitations,Writing only,—

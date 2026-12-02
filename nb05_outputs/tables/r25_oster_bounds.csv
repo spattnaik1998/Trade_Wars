@@ -1,0 +1,3 @@
+variable,beta_uncontrolled,R2_uncontrolled,beta_controlled,R2_controlled,R2_max,delta_for_beta0,beta_star_delta1
+Buyer's share of our exports,-0.1097,0.0674,-0.0709,0.5143,0.6686,5.2897,-0.0575
+Differentiation (Rauch),-0.0395,0.0087,-0.0146,0.5143,0.6686,1.9139,-0.007
